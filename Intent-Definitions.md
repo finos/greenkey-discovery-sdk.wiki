@@ -61,7 +61,7 @@ intents:
       - corporate_bond
 ```
 
-### `domains`
+### `domain`
 
 ```yaml
 intents:
