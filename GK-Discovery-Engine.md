@@ -1,7 +1,5 @@
 ![GreenKey](https://transcription.greenkeytech.com/gklogo.png)
 
-**Version 0.1 Documentation**
-
 An overview and best practices for using Scribe Discovery to find and interpret patterns in voice transcripts
 
 
