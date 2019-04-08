@@ -58,6 +58,7 @@ We do this in the same `definitions.yaml` that we put our entities in.
 
 Open this file and add in the following:
 
+`definitions.yaml`
 ```yaml
 intents:
   directions:
@@ -81,11 +82,11 @@ We named our entity `transportation_type`, so the entity we put in the `"entitie
 
 ## Step 4: Giving Our Custom Definitions To Discovery
 
-This is technically all we need to start using Discovery to detect intents and entities.
+The `definitions.yaml` we created in step 3 is technically all we need to start using Discovery to detect intents and entities.
 Let's upload this to Discovery now.
 
 Navigate to the parent directory of your newly created `custom` directory.
-Let's create a shell script to lauch our container called `run_discovery.sh`
+Let's create a shell script to launch our container called `run_discovery.sh`
 
 ```bash
 touch run_discovery.sh
