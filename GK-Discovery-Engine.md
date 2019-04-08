@@ -1,5 +1,4 @@
 ![GreenKey](https://transcription.greenkeytech.com/gklogo.png)
-# Scribe Discovery Engine
 
 **Version 0.1 Documentation**
 
