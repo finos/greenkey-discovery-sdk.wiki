@@ -30,7 +30,7 @@ It also informs Discovery which entities are associated with each intent.
 The entities that are to be searched for should be used in the format `@entity_name`, where "entity_name" would correspond with the name of an entity definition.
 Discovery will automatically look up the definition for this entity, and train its model based on the entity definition found therein.
 
-For more information on how to create an entity definition, click [here](mount_volume_folder_structure.md).
+For more information on how to create an entity definition, click [here](Entity-Definition.md).
 
 You can use regex with the entities in the intent examples.
 
