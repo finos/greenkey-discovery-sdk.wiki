@@ -59,12 +59,12 @@ entities:
 Any built-in entities must be prefaced with an `@` sign the same as they were with custom defined entities.
 The entire pattern must also be inside of quotes because `@` is a reserved symbol in yaml.
 
-For a full list of the built-in entities, click [here](TODO).
+For a full list of the built-in entities, click [here](Included-Entities).
 
 ## Using Regex With Entity Patterns
 
 Discovery definitions allow you to use regex when composing entities out of other entities.
-For more information on regex patterns, click [here](TODO).
+For more information on regex patterns, click [here](Entity-Regex-Patterns).
 
 
 # Entity Definition Options and Parameters
