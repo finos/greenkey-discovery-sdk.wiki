@@ -12,4 +12,4 @@
 
 [Structure Enforcement](Structure-Enforcement)
 
-(Built-in Entities](Included-Entities)
+[Built-in Entities](Included-Entities)
