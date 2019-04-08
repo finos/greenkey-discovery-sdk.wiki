@@ -1,4 +1,4 @@
-[Intro](GK-Discovery-Engine)
+[About Discovery Engine](GK-Discovery-Engine)
 
 [Overview of Definition File](Definition-File-Overview)
 
@@ -7,3 +7,9 @@
 [Intent Definitions](Intent-Definitions)
 
 [Entity Definitions](Entity-Definitions)
+
+[Entity Regex Patterns](Entity-Regex-Patterns)
+
+[Structure Enforcement](Structure-Enforcement)
+
+(Built-in Entities](Included-Entities)
