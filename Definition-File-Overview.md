@@ -32,7 +32,7 @@ intents:
 
 The above definition file contains a single key, `intents`, which contains intent definitions.
 
-The `intents` property is made of two intent definitions: `hot_dog` and `not_hot_dog`
+The `intents` property is made of two intent definitions: `hot_dog` and `not_hot_dog`.
 Each intent definition then has a series of examples.
 
 Discovery will use these examples to learn what instances of `hot_dog` and `not_hot_dog` look like.
