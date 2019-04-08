@@ -88,11 +88,11 @@ For a more detailed explanation of the available options for entity definitions,
 Let's take a quick look at the Discovery resquest/response cycle.
 
 We can send a request to Discovery using curl.
-To test out Discovery with the sentence, "I ate a hot dog today.", we would format our request as follows.
+To test out Discovery with the sentence, "I ate a hot dog today," we would format our request as follows.
 
 ```bash
 curl --header "Content-Type: application/json" \
-  -d '{"transcript":"i ate a hot dog today"}' \
+  -d '{"transcript":"I ate a hot dog today"}' \
   localhost:8000/process
 ```
 
