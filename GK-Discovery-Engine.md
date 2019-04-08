@@ -12,7 +12,6 @@ If you're interested in building a voice command or searching for a particular p
 ```text
 Turn right and stop at nine west monroe street
 ```
-This
 In reality, noisy environments and dense language can reduce transcription accuracy. Our [real-time](https://transcription.greenkeytech.com/sqc-06437d7/) and [delayed](https://transcription.greenkeytech.com/svt-e0286da/) transcription engines produce a large number of phonetic possibilities. Scribe Discovery searches this matrix to find your target phrases or voice commands even in inaccurate transcription. In the example above, Discovery could handle for transcription errors like these:
 
 ```text
