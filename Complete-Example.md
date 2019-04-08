@@ -22,7 +22,7 @@ touch definitions.yaml
 
 We now have our `custom` folder set up to start customizing Discovery.
 
-### Step 2: Create an entity
+## Step 2: Create an entity
 
 A user would expect different directions to an address depending on their means of transportation.
 The first bit of information we will therefore need from the user is their means of transportation.
