@@ -4,10 +4,6 @@
 
 An overview and best practices for using Scribe Discovery to find and interpret patterns in voice transcripts
 
-<br>
-
----
-<br>
 
 ## What Does Discovery Do?
 
