@@ -1,9 +1,13 @@
 Here you will find detailed documentation on how to customize Discovery.
 
-For an overview of Discovery, and a discussion of what makes it unique from other tools read the [Discovery Overview](GK-Discovery-Engine).
+1. [Discovery Overview](GK-Discovery-Engine)
+    - For an overview of Discovery, and a discussion of what makes it unique from other tools.
 
-For an overview of how to create custom definitions for Discovery, see the [Definition File Overview](Definition-File-Overview).
+1. [A Complete Example](Complete-Example).
+    - Follow along with this step-by-step example project on customizing Discovery for hands-on experience.
 
-For a step-by-step example project on customizing Discovery, follow along with [a complete example](Complete-Example).
+1. [Definition File Overview](Definition-File-Overview).
+    - Offers an overview of how to create custom definitions for Discovery, and get responses back from Discovery.
 
-For a full explanation of the options and parameters for customizing Intent and Entity definitions, see the pages [Intent Definitions](Intent-Definitions) and [Entity Definitions](Entity-Definitions) respectively.
+1. [Intent Definitions](Intent-Definitions) and [Entity Definitions](Entity-Definitions)
+    - A full explanation of the options and parameters for customizing Intent and Entity definitions
