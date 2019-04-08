@@ -63,8 +63,6 @@ To get the most out of Discovery, you will need to know how to define your own i
 
 To learn how to make your own `definitions.yaml` file, click [here](Definition-File-Overview).
 
-[Overview of Definition File](Definition-File-Overview)
-
 ### Getting Started
 
 If you want to try it out, read about how to quickly [Deploy Discovery](https://transcription.greenkeytech.com/discovery-1890af/deploying/) on your own machine to develop against it.
