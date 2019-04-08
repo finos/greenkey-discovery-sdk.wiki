@@ -1,6 +1,6 @@
 ![GreenKey](https://transcription.greenkeytech.com/gklogo.png)
 
-# Creating a definition file
+# Creating a Definition File
 
 Discovery can be used to find custom "intents" and "entities".
 This page gives you an overview on how to configure Discovery with a definition file.
@@ -11,7 +11,7 @@ This volume is how you will provide Discovery with your own custom intents and e
 The first thing you will need in this folder is a definition file called `definitions.yaml`.
 This file is expected to be valid YAML.
 
-## Creating an `definitions.yaml` file To classify intents
+## Creating a `definitions.yaml` File To Classify Intents
 
 Let's take a look at an example definition file that identifies speakers talking about hotdogs.
 
@@ -44,7 +44,7 @@ The above definition file only has three example sentences per intent.
 In practice, you will want many more examples to improve accuracy in your definition file.
 
 
-## Adding entities to the `definitions.yaml`
+## Adding Entities to the `definitions.yaml`
 
 Once we have pinpointed the intent of an expression, it is possible to analyze the expression for entities.
 
@@ -80,7 +80,7 @@ Because we specified `@food_item` in our example sentences, we must have a corre
 The definition for `food_item` is a word bank of possibilities.
 If Discovery happens to find any of the items in the entity word bank, they will be returned to the user with the corresponding entity label.
 
-## Sending a request to Discovery
+## Sending a Request to Discovery
 
 Let's take a quick look at the Discovery resquest/response cycle.
 
