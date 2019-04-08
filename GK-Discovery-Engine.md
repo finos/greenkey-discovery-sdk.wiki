@@ -61,12 +61,13 @@ Scribe's Discovery Engine uses fuzzy logic to detect patterns in text, even on a
 ---
 To get the most out of Discovery, you will need to know how to define your own intents, which is done with an `definitions.yaml` file. You will also need to know how to define the entities associated with your intents before Discovery can properly find and label them.
 
-To learn how to make your own `definitions.yaml` file, click [here](intents_definition_file.md).
+To learn how to make your own `definitions.yaml` file, click [here](Definition-File-Overview).
 
-To learn about how to make your own entities, click [here](creating_entities.md).
+[Overview of Definition File](Definition-File-Overview)
 
 ### Getting Started
-If you want to try it out, read about how to quickly [Deploy Discovery](deploying) on your own machine to develop against it.
+
+If you want to try it out, read about how to quickly [Deploy Discovery](https://transcription.greenkeytech.com/discovery-1890af/deploying/) on your own machine to develop against it.
 
 Our [Discovery SDK](https://github.com/finos-voice/greenkey-discovery-sdk) gives you complete end-to-end examples to get you started building your own interpreter.
 
