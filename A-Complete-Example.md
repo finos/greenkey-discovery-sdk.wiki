@@ -1,11 +1,6 @@
 ![GreenKey](https://transcription.greenkeytech.com/gklogo.png)
 # Complete Example: A Request For Directions
 
-<br>
-
----
-<br>
-
 Let's create a complete example to demonstrate how to customize Discovery to interpret transcripts.
 For this example, we will create an interpreter that can create directions for a user.
 
