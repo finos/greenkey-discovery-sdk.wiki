@@ -43,6 +43,7 @@ We could send discovery a transcript `"i ate three hot dogs for lunch today"`, i
 The above definition file only has three example sentences per intent.
 In practice, you will want many more examples to improve accuracy in your definition file.
 
+For a more detailed explanation of the available options for intent definitions, click [here](Intent-Definitions).
 
 ## Adding Entities to the `definitions.yaml`
 
@@ -79,6 +80,8 @@ Because we specified `@food_item` in our example sentences, we must have a corre
 
 The definition for `food_item` is a word bank of possibilities.
 If Discovery happens to find any of the items in the entity word bank, they will be returned to the user with the corresponding entity label.
+
+For a more detailed explanation of the available options for entity definitions, click [here](Entity-Definitions).
 
 ## Sending a Request to Discovery
 
@@ -125,3 +128,5 @@ If Discovery was configured with the previous definition file for food items, it
 ```
 
 This payload contains a lot of information, but for now notice that it was able to identify `food_item` with the value `Hot dog`.
+
+For a more detailed explanation of setting up and configuring Discovery, see the full [Deployment Documentation](https://transcription.greenkeytech.com/discovery-1890af/deploying).
