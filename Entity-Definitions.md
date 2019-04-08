@@ -10,7 +10,7 @@ They are listed below.
 The first way to define an entity is to provide a list of words that Discovery should identify as belonging to an entity.
 Anytime Discovery finds any of the words from this bank in a transcript, they will be returned to the user with the respective entity label in the Discovery response payload.
 
-The following example demonstrates how to create an entity with the word bank.
+The following example demonstrates how to create an entity with a word bank.
 ```yaml
 entities:
   animals:
