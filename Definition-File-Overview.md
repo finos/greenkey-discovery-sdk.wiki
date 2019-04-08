@@ -37,13 +37,13 @@ Each intent definition then has a series of examples.
 
 Discovery will use these examples to learn what instances of `hot_dog` and `not_hot_dog` look like.
 
-If we start up Discovery With the above definition, we can then use Discovery to classify intents.
-We could send discovery a transcript `"i ate three hot dogs for lunch today"`, it will successfully identify the "intent" of the transcript as `hotdog`.
+If we start up Discovery with the above definition, we can then use Discovery to classify intents.
+We can send Discovery a transcript `"i ate three hot dogs for lunch today"`, and it will successfully identify the "intent" of the transcript as `hotdog`.
 
 The above definition file only has three example sentences per intent.
 In practice, you will want many more examples to improve accuracy in your definition file.
 
-For a more detailed explanation of the available options for intent definitions, click [here](Intent-Definitions).
+For a more detailed explanation of the available options for creating custom intent definitions, see the [Intent Definitions Documentation](Intent-Definitions).
 
 ## Adding Entities to the `definitions.yaml`
 
@@ -81,7 +81,7 @@ Because we specified `@food_item` in our example sentences, we must have a corre
 The definition for `food_item` is a word bank of possibilities.
 If Discovery happens to find any of the items in the entity word bank, they will be returned to the user with the corresponding entity label.
 
-For a more detailed explanation of the available options for entity definitions, click [here](Entity-Definitions).
+For a more detailed explanation of the available options for entity definitions, see the [Entity Definitions Documentation](Entity-Definitions).
 
 ## Sending a Request to Discovery
 
