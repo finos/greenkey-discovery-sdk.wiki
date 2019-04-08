@@ -69,7 +69,7 @@ For more information on regex patterns, click [here](TODO).
 
 # Entity Definition Options and Parameters
 
-## spacing_threshold
+## `spacing_threshold`
 
 ```yaml
 entities:
@@ -86,7 +86,7 @@ As entity definitions get longer, the odds of the speaker putting in an extra "u
 Avoid putting a spacing threshold that is too high, as this will increase computation time, and increase false positives.
 For long phrases, A `spacing_threshold` of `1` or `2` is usually appropriate.
 
-## file
+## `file`
 
 ```yaml
 entities:
@@ -109,7 +109,7 @@ If you have an extremely large list of words, it might be more convenient to sav
 If this is the case, save a text file with your word bank in your custom directory next to your definitions file.
 The text file should create a new line for each word or words that should be identified as an entity.
 
-## spacer
+## `spacer`
 
 ```yaml
 entities:
@@ -126,7 +126,7 @@ If you would like the entities collapsed (with no space between them), set the s
 spacer: ""
 ```
 
-## formatting
+## `formatting`
 
 ```yaml
 entities:
@@ -153,7 +153,7 @@ formatting: "int(entity) + 100"  # Returns the entity with 100 added to it
 formatting: "."  # ignores the entity value and will always return a "." for the discovered entity
 ```
 
-## validation
+## `validation`
 
 ```yaml
 entities:
