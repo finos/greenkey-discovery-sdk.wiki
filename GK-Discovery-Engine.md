@@ -51,7 +51,7 @@ This is where the Discovery Engine becomes essential in parsing out entities of 
 Scribe's Discovery Engine uses fuzzy logic to detect patterns in text, even on audio that has been incorrectly transcribed, so long as the audio was transcribed with the Scribe Voice-to-Text Service.
 
 ---
-To get the most out of Discovery, you will need to know how to define your own intents, which is done with an `definitions.yaml` file. You will also need to know how to define the entities associated with your intents before Discovery can properly find and label them.
+To get the most out of Discovery, you will need to know how to define your own intents, which is done with a `definitions.yaml` file. You will also need to know how to define the entities associated with your intents before Discovery can properly find and label them.
 
 To learn how to make your own `definitions.yaml` file, click [here](Definition-File-Overview).
 
