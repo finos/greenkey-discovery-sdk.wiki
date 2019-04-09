@@ -18,7 +18,7 @@ Turn rite and stop at none best monroe sweet
 ```
 
 ## How Discovery Works
-Discovery takes a transcription as input, and determines the "intent" of that transcript, and then return all the "entities" from the transcript that correspond with that intention back to the user.
+Discovery takes a transcription as input, and determines the "intent" of that transcript, and then returns all the "entities" from the transcript that correspond with that intention back to the user.
 
 ### Intents
 Discovery works by first classifying strings into "intents."
