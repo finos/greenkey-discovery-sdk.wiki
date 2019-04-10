@@ -6,7 +6,7 @@ Discovery definitions allow you to use regex on entities.
 Regex can be used when declaring an entity pattern that is composed of other entities, or when declaring an intent definition whose examples use entities.
 These are the usual regex notations that are supported.
 
-## repetition `{1,10}`
+## Repetition `{1,10}`
 
 ```yaml
 entities:
@@ -17,7 +17,7 @@ entities:
 If an entity can show up multiple times, follow the entity with bracket syntax to indicate the minimum and maximum number of times the entity can show up.
 The above pattern is looking for any occurrence of numbers showing up between one and four times.
 
-## either/or `(|)`
+## Either/or `(|)`
 
 ```yaml
 entities:
@@ -27,7 +27,7 @@ entities:
 
 Use a `|` to divide two or more entities, when any single one can be used.
 
-## optional `?`
+## Optional `?`
 ```yaml
 entities:
   apartment_number:
@@ -36,7 +36,7 @@ entities:
 
 Use a `?` after an entity if it's presence is optional.
 
-## Comine regex freely
+## Combine regex freely
 
 You may use as much regex as you need in a single expression.
 
