@@ -29,7 +29,7 @@ intents:
   coordinates:
     entity_patterns:
       - ["latitude", "longitude"]
-    structured_enforcement: true
+    structure_enforcement: true
 ```
 
 By setting the `structure_enforcement` property to `true`, Discovery now knows that the entities it detects must show up in a particular order.
