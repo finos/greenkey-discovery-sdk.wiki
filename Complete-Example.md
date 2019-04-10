@@ -32,9 +32,8 @@ An individual piece of information like this is labeled an "entity".
 To get Discovery to understand this entity, we must create an entity definition in our `definitions.yaml`.
 Let's do that now.
 
-In your definitions file, add the following code:
+In your definitions file (`definitions.yaml`), add the following code:
 
-`definitions.yaml`
 ```yaml
 entities:
   transportation_method:
