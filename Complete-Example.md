@@ -55,9 +55,8 @@ The above entity definition tells Discovery to identify any words that it finds 
 Before Discovery can go and find any instances of the `transportation_type` entity in our audio files, we must first associate this entity with an intent.
 We do this in the same `definitions.yaml` that we put our entities in.
 
-Open this file and add in the following:
+Open `definitions.yaml` and add in the following:
 
-`definitions.yaml`
 ```yaml
 intents:
   directions:
@@ -91,9 +90,8 @@ Let's create a shell script to launch our container called `run_discovery.sh`
 touch run_discovery.sh
 ```
 
-Inside the file, add these contents:
+Inside `run_discovery.sh`, add these contents:
 
-`run_discovery.sh`
 ```sh
 #!/bin/bash
 
@@ -227,9 +225,8 @@ When composing an entity out of other entities, you can use regex like we did wi
 The `spacing_threshold` allows for up to `2` extra utterances in between the entities in the pattern.
 This is useful in case the speaker stutters or says "um" during an expression.
 
-Here is what your complete file should look like:
+Here is what your complete `definitions.yaml` file should look like:
 
-`definitions.yaml`
 ```yaml
 intents:
   directions:
