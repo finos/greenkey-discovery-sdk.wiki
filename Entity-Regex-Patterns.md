@@ -4,7 +4,7 @@
 
 Discovery definitions allow you to use regex on entities.
 Regex can be used when declaring an entity pattern that is composed of other entities, or when declaring an intent definition whose examples use entities.
-All the usual regex notations are supported.
+These are the usual regex notations that are supported.
 
 ## repetition `{1,10}`
 
