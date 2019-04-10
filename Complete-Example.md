@@ -167,7 +167,7 @@ You should get this response back from Discovery:
 A street address is generally composed of a building number and a street name, and optionally a direction for the street name and street type.
 Let's create entities for all of these pieces.
 
-Add the following code to the `definitions.yaml` file under `enities`
+Add the following code to the `definitions.yaml` file under `enities`:
 ```yaml
   direction:
     - north
