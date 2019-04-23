@@ -113,12 +113,30 @@ To learn how to structure an entity definition, click [here](TODO.md),
 ### `entity_patterns`
 
 This property should be used in conjunction with `structure_enforcement`.
-If your entity does not have `examples`, specify valid arrangements of entities in this property.
+If your intent does not have `examples`, specify valid arrangements of entities in this property.
+If your intent does have `examples`, and all of the valid entity structures are represented in your example sentences, then you do not need this property. 
 
 ```yaml
 intents:
   time_range:
     entity_patterns:
-      - ["starting_time", "ending_time"]
+      - "@starting_time @ending_time"
     structured_enforcement: true
+```
+
+### `required_entities`
+
+List any entities that must be present for an intent to be considered valid.
+If any entities listed under the `required_entities` are not present in the transcript, then no entities will be returned.
+The required entities will be searched for first, and can therefore be used as a speed boost to eliminate unnecessary processing time.
+
+```yaml
+intents:
+  trade_history:
+    examples:
+      - "pull up my @number_of_trades @trade_value_filter for @corporate_bond"
+      - "show me my @number_of_trades for @corporate_bond"
+      - "show the @number_of_trades that were @trade_value_filter for @corporate_bond"
+    required_entities:
+      - corporate_bond
 ```
