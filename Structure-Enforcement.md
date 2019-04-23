@@ -15,8 +15,8 @@ The coordinates for Chicago, Illinois are  "41.88, -87.63".
 Someone might read this aloud as "forty one eighty eight negative eighty seven sixty three."
 
 To detect latitude and longitude, we would create very similar entity definitions for both.
-According to how our example reader prefers to read the coordinates, the entity definition for latitude or longitude would basically be a series of numbers, optionally preceeded by a plus or minus sign.
-For this example, how would Discovery know which number patterns are lattitude, and which are longitude?
+According to how our example reader prefers to read the coordinates, the entity definition for latitude or longitude would basically be a series of numbers, optionally proceeded by a plus or minus sign.
+For this example, how would Discovery know which number patterns are latitude, and which are longitude?
 
 #### We solve this problem with "structure enforcement."
 
@@ -28,7 +28,7 @@ Let's construct an intent definition for the example above.
 intents:
   coordinates:
     entity_patterns:
-      - ["latitude", "longitude"]
+      - "@latitude @longitude"
     structure_enforcement: true
 ```
 
@@ -42,7 +42,7 @@ The only classification for them that follows a valid entity pattern, however, i
 ### Structure Confidence
 
 Discovery will give the found entities a score to indicate how well the entities adhered to any patterns provided in the intent definition.
-If the previous example was submitted to Discovery, we would get the following json returned.
+If the previous example was submitted to Discovery, we would get the following JSON returned.
 
 ```json
 {
@@ -116,5 +116,9 @@ If you are using the `examples` property in your intent definition, this can dou
 Simply make sure that all the possible valid arrangements of entities are represented in your example sentences, and specify the `structure_enforcement` property as `true`.
 
 If you do not have an `examples` property, because you are not using Discovery to classify your intent, you can specify an `entity_patterns` property.
-This property is an array of arrays of entity strings.
+This property is an array of strings.
+Each string should list out the entities in the order that they must show up in order to be considered valid.
 Each entity string must have a corresponding entity definition file of the same name.
+
+Just as is the case with the `examples` property, you may [use regex with your patterns](Entity-Regex-Patterns).
+
