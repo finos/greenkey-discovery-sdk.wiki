@@ -167,3 +167,16 @@ In the example above, we check that the year is after 1990 to be considered vali
 
 Validation functions use Python expressions.
 The entity is available in the expression as the variable `entity`.
+
+## `regex`
+
+```yaml
+entities:
+  id_entity:
+    regex: '\w+-\d+'  # wrap your regex string in single quotes!
+```
+
+Discovery also allows you to define your entities with a regex pattern.
+Instead of providing a word bank for your entity definition, include the key `regex` followed by a valid regex string.
+Due to the limitations of yaml, it is best to wrap your regex string in single quotes.
+
