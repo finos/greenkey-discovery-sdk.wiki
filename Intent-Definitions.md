@@ -103,7 +103,7 @@ The payload from discovery will contain the key structure confidence with the re
 ```yaml
 intents:
   time_range:
-    structured_enforcement: true
+    structure_enforcement: true
     examples:
       - "I'll be at work from @starting_time and @ending_time"
 ```
@@ -121,7 +121,7 @@ intents:
   time_range:
     entity_patterns:
       - "@starting_time @ending_time"
-    structured_enforcement: true
+    structure_enforcement: true
 ```
 
 ### `required_entities`
