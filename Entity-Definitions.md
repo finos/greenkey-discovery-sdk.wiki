@@ -180,3 +180,16 @@ Discovery also allows you to define your entities with a regex pattern.
 Instead of providing a word bank for your entity definition, include the key `regex` followed by a valid regex string.
 Due to the limitations of yaml, it is best to wrap your regex string in single quotes.
 
+## `->` (replacements)
+
+```yaml
+entities:
+  ticker:
+    - apple -> AAPL
+    - microsoft -> MSFT
+    - netflix -> NFLX
+```
+
+If you would like to replace any found entities with some formatted representation of the entity, simply add the replacement arrow `->` followed by the word you wish to have returned from Discovery.
+
+In the above example, the user can say "apple", but the payload from Discovery will contain "AAPL".
