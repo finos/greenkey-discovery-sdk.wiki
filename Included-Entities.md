@@ -1,4 +1,5 @@
-![GreenKey](https://transcription.greenkeytech.com/gklogo.png)
+<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="300" />
+
 # Included Tokens
 
 Discovery comes with the following entity definitions included:

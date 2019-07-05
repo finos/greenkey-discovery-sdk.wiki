@@ -1,4 +1,5 @@
-![GreenKey](https://transcription.greenkeytech.com/gklogo.png)
+<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="300" />
+
 # Complete Example: A Request For Directions
 
 Let's create a complete example to demonstrate how to customize Discovery to interpret transcripts.

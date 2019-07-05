@@ -1,4 +1,4 @@
-![GreenKey](https://transcription.greenkeytech.com/gklogo.png)
+<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="200" />
 
 An overview and best practices for using Scribe Discovery to find and interpret patterns in voice transcripts
 
