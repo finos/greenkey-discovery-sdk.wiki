@@ -1,3 +1,5 @@
+<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="200" />
+
 Here you will find detailed documentation on how to customize Discovery.
 
 1. [Discovery Overview](GK-Discovery-Engine)
