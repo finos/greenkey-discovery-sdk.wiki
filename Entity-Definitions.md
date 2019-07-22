@@ -193,3 +193,9 @@ entities:
 If you would like to replace any found entities with some formatted representation of the entity, simply add the replacement arrow `->` followed by the word you wish to have returned from Discovery.
 
 In the above example, the user can say "apple", but the payload from Discovery will contain "AAPL".
+
+## Exposing components to the schema
+
+The returned json from discovery can be customized through defining the schema to be output. Our [example](https://github.com/finos-voice/greenkey-discovery-sdk/wiki/Complete-Example#step-9-customizing-your-return-json-from-discovery) demonstrates how to add custom json output using a schema.
+
+Named components of entities can be referenced in the schema  (e.g. `instrument.ticker`). In order to make these available to the discovery output, be sure to add `component_list: true` in the yaml definition for the 'parent' entity that contains the component (e.g. instrument: - component_list: true).
