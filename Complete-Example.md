@@ -451,8 +451,9 @@ intents:
       - transportation_type
       - address
     schema:
-      destination_address: "@complete_address"
-      transportation_method: "@transportation_type"
+      return_json:
+        destination_address: "@complete_address"
+        transportation_method: "@transportation_type"
 ```
 
 Now, modify your run script to contain `USE_CUSTOM_JSON_SCHEMA="True"`.
