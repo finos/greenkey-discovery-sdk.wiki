@@ -140,3 +140,6 @@ intents:
     required_entities:
       - corporate_bond
 ```
+
+### Customizing your return json
+Discovery output for an intent can be customized to contain entity names by specifying the schema and return_json keys. Please our [example](https://github.com/finos-voice/greenkey-discovery-sdk/wiki/Complete-Example#step-9-customizing-your-return-json-from-discovery) for details on how to use this.
