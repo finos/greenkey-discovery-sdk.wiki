@@ -194,7 +194,7 @@ If you would like to replace any found entities with some formatted representati
 
 In the above example, the user can say "apple", but the payload from Discovery will contain "AAPL".
 
-## Exposing components to the schema
+## Exposing entity components in returned JSON
 
 The returned json from discovery can be customized through defining the schema to be output. Our [example](https://github.com/finos-voice/greenkey-discovery-sdk/wiki/Complete-Example#step-9-customizing-your-return-json-from-discovery) demonstrates how to add custom json output using a schema.
 
