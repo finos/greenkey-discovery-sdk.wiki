@@ -139,7 +139,7 @@ entities:
 
 You can optionally provide a function to apply formatting to your entity.
 By default, every entity will have its first letter capitalized.
-In the example above, we call the `lower()` function on our entity before returning it to force all the letters to be uppercased.
+In the example above, we call the `lower()` function on our entity before returning it to force all the letters to be upper-cased.
 
 Formatting functions use Python expressions.
 The entity is available in the expression as the variable `entity`.
