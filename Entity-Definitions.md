@@ -180,6 +180,10 @@ Discovery also allows you to define your entities with a regex pattern.
 Instead of providing a word bank for your entity definition, include the key `regex` followed by a valid regex string.
 Due to the limitations of yaml, it is best to wrap your regex string in single quotes.
 
+Note that Discovery will automatically wrap your regex patter with `^` and `$` to denote complete string matches. To use more complex regex flags or disable this behavior, you can specify `EXPLICIT_REGEX=True` on Discovery launch.
+
+If you'd like to utilize regex patterns across spaces, it's best to have multiple regex tokens that act on a single string (without spaces) and then apply more complex logic via formatting or validation using a composite entity comprising your individual regex entities.
+
 ## `->` (replacements)
 
 ```yaml
