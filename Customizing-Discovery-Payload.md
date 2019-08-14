@@ -1,0 +1,152 @@
+You have the ability to customize the json that is returned from Discovery.
+
+You must set the environment variable `USE_CUSTOM_JSON_SCHEMA=True` for this feature to be activated.
+
+## Schema property
+Discovery output for an intent can be customized to contain entity names by specifying the `schema`.
+This property in turn has a `return_json` property where you can add the keys/values you wish to exist in the payload from Discovery.
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+    schema:
+      return_json:
+        food: "@food_item"
+```
+
+The above would result in the following payload from discovery:
+```json
+{
+  "food": "salad"
+}
+```
+### Nesting Data
+
+The `return_json` can contain nesting. 
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+    schema:
+      return_json:
+        version: "1.0"
+        information:
+          food: "@food_item"
+          region: "us"
+```
+
+The above would result in the following payload from discovery:
+
+```json
+{
+  "version": "1.0",
+  "information": {
+    "food": "salad",
+    "region": "us",
+  }
+}
+```
+
+### Interpolating
+
+You can use multiple entities per string. They will get interpolated into whatever other contents are in the string.
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+      - table_number
+    schema:
+      return_json:
+        food: "The customer wants a @food_item for table @table_number"
+```
+
+The above would result in the following payload from discovery:
+
+```json
+{
+  "food": "The customer wants a salad for table 3".
+}
+```
+
+### Array of Entities
+
+You can expand an array of entities with the following syntax:
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+    schema:
+      return_json:
+        food: ["@food_item"]
+```
+
+This would list all matching entities that were discovered.
+
+```json
+{
+  "food": ["salad", "apple", "falafel sandwich"]
+}
+```
+
+### Default Values
+
+You can supply default values to the schema, so that something will populate even if no entity is discovered, like so:
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+    schema:
+      return_json:
+        food: "@food_item"
+      default_entity_values:
+        food_item: "pasta"
+```
+
+### Accessing entities properties
+
+#### Composite Entities
+
+If you create an entity out of other entities, and then would like to use one of the component entities in your custom json payload, use "dot syntax" to access the component entities:
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+    schema:
+      return_json:
+        food: "@food_item.type"
+        size: "@food_item.size"
+```
+
+#### Interpreted Transcript
+
+Entities also come with an 'interpreted_transcript' property, that can be used to see un-formatted utterances. These are accessed with the same "dot syntax".
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+    schema:
+      return_json:
+        food: "@food_item"
+        spoken_utterance: "@food_item.interpreted_transcript"
+```
+
+```json
+{
+  "food": "3 Bananas",
+  "spoken_utterance": "three bananas"
+}
+```
