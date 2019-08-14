@@ -7,6 +7,14 @@
 The available parameters to use in intent definition are listed below.
 At the very least, an intent must either have an `examples` property, an `entities` property, or an `entity_patterns` property.
 
+[`examples`](#examples)
+[`entities`](#entities)
+[`structure_enforcement`](#structure_enforcement)
+[`entity_patterns`](#entity_patterns)
+[`required_entities`](#required_entities)
+[`schema`](#schema)
+[`domain`](#domain)
+
 ### `examples`
 
 Each intent object can have a set of `examples`.
@@ -61,39 +69,6 @@ intents:
       - corporate_bond
 ```
 
-### `domain`
-
-```yaml
-intents:
-  location:
-    domain: directions
-    examples:
-      - "I live at @address"
-      - "Turn right at @address"
-      - "Please take me to @address"
-  license_plate:
-    domain: safety
-    examples:
-      - "in pursuit of vehicle license @license_plate"
-      - "the plates are @license_plate"
-      - "he is driving a red car @license_plate"
-```
-
-Intents can also be grouped into "domains."
-This can be useful for aiding Discovery in intent classification for users that have many different intents.
-You can include the domain in a request to Discovery, which will limit Discovery to only search for intents that belong to that particular domain.
-
-The following shows an intent configuration file with two different intents that belong to two different domains.
-In actual practice, you would not need to specify domain unless you had many more intents.
-
-
-```bash
-curl -X POST http://localhost:1234/discover \
-     -H "Content-Type: application/json" \
-     -d '{"retainLattice":"false", "domains":["directions"], "transcript": "drive me to fifty five west monroe"}'
-```
-
-
 ### `structure_enforcement`
 
 If you require that entities occur in the order to specify in your `examples` or `entity_patterns` properties, set `structure_enforcement` to `true`.
@@ -145,3 +120,35 @@ intents:
 
 Discovery output for an intent can be customized to contain entity names by specifying the `schema` property.
 You can find more information on this on the [Customizing Discovery Payload](Customizing-Discovery-Payload) page.
+
+### `domain`
+
+```yaml
+intents:
+  location:
+    domain: directions
+    examples:
+      - "I live at @address"
+      - "Turn right at @address"
+      - "Please take me to @address"
+  license_plate:
+    domain: safety
+    examples:
+      - "in pursuit of vehicle license @license_plate"
+      - "the plates are @license_plate"
+      - "he is driving a red car @license_plate"
+```
+
+Intents can also be grouped into "domains."
+This can be useful for aiding Discovery in intent classification for users that have many different intents.
+You can include the domain in a request to Discovery, which will limit Discovery to only search for intents that belong to that particular domain.
+
+The following shows an intent configuration file with two different intents that belong to two different domains.
+In actual practice, you would not need to specify domain unless you had many more intents.
+
+
+```bash
+curl -X POST http://localhost:1234/discover \
+     -H "Content-Type: application/json" \
+     -d '{"retainLattice":"false", "domains":["directions"], "transcript": "drive me to fifty five west monroe"}'
+```
