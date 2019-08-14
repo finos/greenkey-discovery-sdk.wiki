@@ -3,7 +3,7 @@ You have the ability to customize the json that is returned from Discovery.
 You must set the environment variable `USE_CUSTOM_JSON_SCHEMA=True` for this feature to be activated.
 
 ## Schema property
-Discovery output for an intent can be customized to contain entity names by specifying the `schema`.
+Discovery output for an intent can be customized to contain entity names by specifying the `schema` property in the intent definition.
 This property in turn has a `return_json` property where you can add the keys/values you wish to exist in the payload from Discovery.
 
 ```yaml
