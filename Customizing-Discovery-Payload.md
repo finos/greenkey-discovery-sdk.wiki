@@ -125,8 +125,8 @@ intents:
       - food_item
     schema:
       return_json:
-        food: "@food_item.type"
-        size: "@food_item.size"
+        food_type: "@food.type"
+        size: "@food.size"
 entities:
   food:
     - "@size @type"
