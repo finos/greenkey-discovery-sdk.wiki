@@ -12,4 +12,6 @@
 
 [Structure Enforcement](Structure-Enforcement)
 
+[Customizing Discovery Payload](Customizing-Discovery-Payload)
+
 [Built-in Entities](Included-Entities)
