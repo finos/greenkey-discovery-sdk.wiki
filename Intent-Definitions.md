@@ -141,6 +141,7 @@ intents:
       - corporate_bond
 ```
 
-### Customizing your return JSON
+### `schema`
+
 Discovery output for an intent can be customized to contain entity names by specifying the `schema` property.
 You can find more information on this on the [Customizing Discovery Payload](Customizing-Discovery-Payload) page.
