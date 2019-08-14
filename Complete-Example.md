@@ -442,7 +442,7 @@ The top result for `complete_address` is "55 West Monroe". Success!
 Depending on your needs, the json response we just received might be more information than you need from Discovery.
 We can greatly simplify the return json by creating a `schema` property to our intent definition to create our own return format.
 
-Open `definitions.yaml` and add the following `schema` content To the `directions` definition:
+Open `definitions.yaml` and add the following `schema` content to the `directions` definition:
 
 ```yaml
 intents:
