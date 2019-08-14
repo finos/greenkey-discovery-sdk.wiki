@@ -22,9 +22,33 @@ The above would result in the following payload from discovery:
   "food": "salad"
 }
 ```
+
+### Interpolating
+
+You can use multiple entities per string. They will get interpolated into whatever other contents are in the string.
+
+```yaml
+intents:
+  food_order:
+    entities:
+      - food_item
+      - table_number
+    schema:
+      return_json:
+        food: "The customer wants a @food_item for table @table_number"
+```
+
+The above would result in the following payload from discovery:
+
+```json
+{
+  "food": "The customer wants a salad for table 3".
+}
+```
+
 ### Nesting Data
 
-The `return_json` can contain nesting. 
+The `return_json` structure can contain nesting of data structures. 
 
 ```yaml
 intents:
@@ -50,30 +74,6 @@ The above would result in the following payload from discovery:
   }
 }
 ```
-
-### Interpolating
-
-You can use multiple entities per string. They will get interpolated into whatever other contents are in the string.
-
-```yaml
-intents:
-  food_order:
-    entities:
-      - food_item
-      - table_number
-    schema:
-      return_json:
-        food: "The customer wants a @food_item for table @table_number"
-```
-
-The above would result in the following payload from discovery:
-
-```json
-{
-  "food": "The customer wants a salad for table 3".
-}
-```
-
 ### Array of Entities
 
 You can expand an array of entities with the following syntax:
@@ -112,11 +112,11 @@ intents:
         food_item: "pasta"
 ```
 
-### Accessing entities properties
+### Accessing Entity Properties with Dot Notation
 
 #### Composite Entities
 
-If you create an entity out of other entities, and then would like to use one of the component entities in your custom json payload, use "dot syntax" to access the component entities:
+If you create an entity out of other entities, and then would like to use one of the component entities in your custom json payload, use "dot notation" to access the component entities:
 
 ```yaml
 intents:
@@ -127,11 +127,20 @@ intents:
       return_json:
         food: "@food_item.type"
         size: "@food_item.size"
+entities:
+  food:
+    - "@size @type"
+  size:
+    - small
+    - large
+  type:
+    - salad
+    - pasta 
 ```
 
 #### Interpreted Transcript
 
-Entities also come with an 'interpreted_transcript' property, that can be used to see un-formatted utterances. These are accessed with the same "dot syntax".
+Entities also come with an 'interpreted_transcript' property, that can be used to see un-formatted utterances. These are accessed with the same "dot notation".
 
 ```yaml
 intents:
