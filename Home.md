@@ -11,5 +11,7 @@ Here you will find detailed documentation on how to customize Discovery.
 1. [Intent Definitions](Intent-Definitions) and [Entity Definitions](Entity-Definitions)
     - A full explanation of the options and parameters for customizing Intent and Entity definitions
 
+
 To see where the project is headed, checkout our [Roadmap](Roadmap).
+
 To understand our current work, checkout our [Backlog](https://github.com/finos/greenkey-discovery-sdk/projects/1)
