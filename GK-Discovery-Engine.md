@@ -10,7 +10,8 @@ If you're interested in building a voice command or searching for a particular p
 ```text
 Turn right and stop at nine west monroe street
 ```
-In reality, noisy environments and dense language can reduce transcription accuracy. Our [real-time](https://transcription.greenkeytech.com/sqc-06437d7/) and [delayed](https://transcription.greenkeytech.com/svt-e0286da/) transcription engines produce a large number of phonetic possibilities. Scribe Discovery searches this matrix to find your target phrases or voice commands even in inaccurate transcription. In the example above, Discovery could handle for transcription errors like these:
+
+In reality, noisy environments and dense language can reduce transcription accuracy. Our transcription engines produce a large number of phonetic possibilities. Scribe Discovery searches this network of phonetic possibilities to find your target phrases or voice commands even in inaccurate transcripts. In the example above, Discovery could handle for transcription errors like these:
 
 ```text
 Turn right and stop at none west monroe street
@@ -57,8 +58,8 @@ To learn how to make your own `definitions.yaml` file, click [here](Definition-F
 
 ### Getting Started
 
-If you want to try it out, read about how to quickly [Deploy Discovery](https://transcription.greenkeytech.com/discovery-1890af/deploying/) on your own machine to develop against it.
+If you want to try it out, read about how to quickly [Deploy Discovery](https://docs.greenkeytech.com/discovery-1890af/) on your own machine to develop against it.
 
 Our [Discovery SDK](https://github.com/finos-voice/greenkey-discovery-sdk) gives you complete end-to-end examples to get you started building your own interpreter.
 
-The Scribe Discovery engine is packaged within our [real-time](https://transcription.greenkeytech.com/sqc-06437d7/) dictation service. If you would like to test off of real audio, check out the docs for SQCServer.
+The Scribe Discovery engine is packaged as part of our GreenKey [Focus](https://docs.greenkeytech.com/) product offering. 
