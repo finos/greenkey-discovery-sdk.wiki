@@ -68,25 +68,8 @@ intents:
       - corporate_bond
 ```
 
-### `structure_enforcement`
-
-If you require that entities occur in the order to specify in your `examples` or `entity_patterns` properties, set `structure_enforcement` to `true`.
-
-The payload from discovery will contain the key structure confidence with the returned entities if `structure_enforcement` is set to `true`.
-
-```yaml
-intents:
-  time_range:
-    structure_enforcement: true
-    examples:
-      - "I'll be at work from @starting_time and @ending_time"
-```
-
-To learn how to structure an entity definition, click [here](TODO.md),
-
 ### `entity_patterns`
 
-This property should be used in conjunction with `structure_enforcement`.
 If your intent does not have `examples`, specify valid arrangements of entities in this property.
 If your intent does have `examples`, and all of the valid entity structures are represented in your example sentences, then you do not need this property. 
 
@@ -95,7 +78,6 @@ intents:
   time_range:
     entity_patterns:
       - "@starting_time @ending_time"
-    structure_enforcement: true
 ```
 
 ### `required_entities`
