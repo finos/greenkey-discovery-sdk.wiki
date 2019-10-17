@@ -9,7 +9,6 @@ At the very least, an intent must either have an `examples` property, an `entiti
 
 [`examples`](#examples)
 [`entities`](#entities)
-[`structure_enforcement`](#structure_enforcement)
 [`entity_patterns`](#entity_patterns)
 [`required_entities`](#required_entities)
 [`schema`](#schema)
