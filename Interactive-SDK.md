@@ -43,3 +43,6 @@ Your browser should launch with the interactive SDK. If it doesn't, navigate to 
 
 Recognized entities from our entity library will be listed in a table. Populated JSON will be shown at the bottom.
 
+## Reloading an interpreter
+
+If you make changes to an interpreter and want to test the new changes, you can press `Reload Discovery Config`. In about 10 - 15 sec, the configuration will reload. If you want to test the same transcript, you may have to change one character to invalidate browser cache. 
