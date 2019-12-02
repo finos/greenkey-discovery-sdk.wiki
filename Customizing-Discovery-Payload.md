@@ -1,6 +1,4 @@
-You have the ability to customize the json that is returned from Discovery.
-
-You must set the environment variable `USE_CUSTOM_JSON_SCHEMA=True` for this feature to be activated.
+In order to leverage the "slot-filling" aspect of Discovery, you can specify custom JSON fields. Discovery will then use an algorithm to populate those fields with the best choice of entities from the array of entities found.
 
 ## Schema property
 Discovery output for an intent can be customized to contain entity names by specifying the `schema` property in the intent definition.
