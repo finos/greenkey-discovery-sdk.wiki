@@ -1,6 +1,6 @@
 In order to leverage the "slot-filling" aspect of Discovery, you can specify custom JSON fields. Discovery will then use an algorithm to populate those fields with the best choice of entities from the array of entities found.
 
-## Schema property
+## Defining your custom JSON schema
 Discovery output for an intent can be customized to contain entity names by specifying the `schema` property in the intent definition.
 This property in turn has a `return_json` property where you can add the keys/values you wish to exist in the payload from Discovery.
 
