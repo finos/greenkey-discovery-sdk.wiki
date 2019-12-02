@@ -2,15 +2,15 @@
 
 Here you will find detailed documentation on how to customize Discovery.
 
-1. [Discovery Overview](GK-Discovery-Engine)
-    - An overview of Discovery, and a discussion of what makes it unique from other tools.
-1. [A Complete Example](Complete-Example)
-    - Follow along with this step-by-step example project on customizing Discovery for hands-on experience.
-1. [Definition File Overview](Definition-File-Overview)
-    - Offers an overview of how to create custom definitions for Discovery, and get responses back from Discovery.
-1. [Intent Definitions](Intent-Definitions) and [Entity Definitions](Entity-Definitions)
-    - A full explanation of the options and parameters for customizing Intent and Entity definitions
-
+* [Discovery Overview](GK-Discovery-Engine)
+* Building a Discovery Interpreter
+  * [Definition File Overview](Definition-File-Overview)
+  * [Intent Definitions](Intent-Definitions)
+  * [Entity Definitions](Entity-Definitions)
+  * * [Entity Regex Patterns](Entity-Regex-Patterns)
+  * * [Built-in Entities](Included-Entities)
+  * [Custom JSON / Slot-Filling](Customizing-Discovery-Payload)
+  * [A Complete Example](Complete-Example)
 
 To see where the project is headed, checkout our [Roadmap](Roadmap).
 
