@@ -48,6 +48,15 @@ intents:
       - "@confirm_word? I'll sell you @product for @price"
 ```
 
+You can also specify your examples in a file:
+
+```yaml
+intents:
+  trade:
+    examples:
+      file: file_with_examples_one_per_line.txt
+```
+
 For more information on how to use regex with Discovery definitions, click [here](Entity-Regex-Patterns).
 
 ### `entities`
