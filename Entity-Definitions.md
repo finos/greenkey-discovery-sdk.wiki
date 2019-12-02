@@ -20,7 +20,7 @@ entities:
     - hedgehog       # quotes are not needed
 ```
 
-## Regex Entities
+### Regex Entities
 Discovery also allows you to define your entities with a regex pattern.
 Instead of providing a word bank for your entity definition, include the key `regex` followed by a valid regex string.
 Due to the limitations of yaml, it is best to wrap your regex string in single quotes.
