@@ -104,6 +104,8 @@ You can find more information on this on the [Customizing Discovery Payload](Cus
 
 ### `domain`
 
+#### NOTE: Domains are now *required* for all intents
+
 ```yaml
 intents:
   location:
