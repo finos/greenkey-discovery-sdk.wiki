@@ -1,9 +1,19 @@
 <img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="200" />
 
-An overview and best practices for using Scribe Discovery to find and interpret patterns in voice transcripts
-
+An overview and best practices for using Discovery to find and interpret patterns in human conversations.
 
 ## What Does Discovery Do?
+
+Discovery performs a natural language processing task sometimes referred to as intent-slot filling. It can take unstructured segments of conversation, extract relevant information, and turn it into structured, JSON data.
+
+Discovery can be useful for a variety of applications such as:
+
+- Powering a voice command or chat bot interface
+- Converting audio into search queries
+- Populating forms with a voice or text command
+- Analyzing the content of conversations
+
+## Why Does Discovery Work Well with Voice Transcription?
 
 If you're interested in building a voice command or searching for a particular pattern from transcription, you may assume you can work off of a transcript like:
 
@@ -19,7 +29,14 @@ Turn rite and stop at none best monroe sweet
 ```
 
 ## How Discovery Works
-Discovery takes a transcription as input, and determines the "intent" of that transcript, and then returns all the "entities" from the transcript that correspond with that intention back to the user.
+
+Discovery performs several steps in intent-slot filling:
+
+1) Discovery takes a transcription as input, and determines the "intent" of that transcript.
+
+2) Discovery then searches for "entities" relevant to that intent.
+
+3) Finally, Discovery uses an algorithm to pick the set of all recognized entities and populates a JSON schema with this information.
 
 ### Intents
 Discovery works by first classifying strings into "intents."
@@ -31,6 +48,9 @@ The next step is to extract out "entities" from a sentence.
 An "entity" is an individual piece of a command statement that provides details about the command.
 In the previous example, we would say there is one entity, "Google Chrome".
 The command to "open" a program is meaningless without the detail of which program to open.
+
+### Slot-filling
+For many conversational segments, a single entity form could map to many meanings, and vice-versa. However, applications are typically looking for a set number of structured fields. In our example of "Google Chrome", both "Google" and "Chrome" could be viable entities on their own, but "Google Chrome" is obviously the preferred entity in this case. Discovery uses an algorithm with several hyperparameters that decide that "Google Chrome" is the best entity to choose over the individual components. These hyperparameters may differ from one context to another.
 
 ---
 
