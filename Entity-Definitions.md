@@ -5,7 +5,8 @@
 There is more than one way to create an entity definition.
 They are listed below.
 
-## Using a list of words
+## Entity types
+### List of Words
 
 The first way to define an entity is to provide a list of words that Discovery should identify as belonging to an entity.
 Anytime Discovery finds any of the words from this bank in a transcript, they will be returned to the user with the respective entity label in the Discovery response payload.
@@ -19,7 +20,41 @@ entities:
     - hedgehog       # quotes are not needed
 ```
 
-## Composing Entities Out Of Other Entities
+## Regex Entities
+Discovery also allows you to define your entities with a regex pattern.
+Instead of providing a word bank for your entity definition, include the key `regex` followed by a valid regex string.
+Due to the limitations of yaml, it is best to wrap your regex string in single quotes.
+
+```yaml
+entities:
+  id_entity:
+    regex: '\w+-\d+'  # wrap your regex string in single quotes!
+```
+
+If you'd like to utilize regex patterns across spaces, it's best to have multiple regex tokens that act on a single string (without spaces) and then apply more complex logic via formatting or validation using a composite entity comprising your individual regex entities.
+
+
+### Built-in Entities
+
+Discovery ships with some built-in entity definitions.
+You can use these to compose custom entity definitions.
+The following definition is looking for any two or three numbers followed by any two letters.
+
+```yaml
+entities:
+  model_number:
+    - "@num @num @letter @letter"          # "num" and "letter" are built-in entity definitions
+    - "@num @num @num @letter @letter"     # we let Discovery know they are entities with the "@" sign
+    - "@num @num @letter @letter @letter"  # make sure to put entity patterns inside of quotes
+```
+
+Any built-in entities must be prefaced with an `@` sign the same as they were with custom defined entities.
+The entire pattern must also be inside of quotes because `@` is a reserved symbol in yaml.
+
+For a full list of the built-in entities, click [here](Included-Entities).
+
+
+### Composing Entities from Other Entities
 
 You can use entities you have defined to create new ones.
 
@@ -42,26 +77,8 @@ The entire pattern must also be inside of quotes because `@` is a reserved symbo
 
 There is no limit to how deeply you can "nest" entity definitions in each other, although there will be more processing time required as entity references pile up.
 
-## Using Built-in Entities
 
-Discovery ships with some built-in entity definitions.
-You can use these to compose custom entity definitions.
-The following definition is looking for any two or three numbers followed by any two letters.
-
-```yaml
-entities:
-  model_number:
-    - "@num @num @letter @letter"          # "num" and "letter" are built-in entity definitions
-    - "@num @num @num @letter @letter"     # we let Discovery know they are entities with the "@" sign
-    - "@num @num @letter @letter @letter"  # make sure to put entity patterns inside of quotes
-```
-
-Any built-in entities must be prefaced with an `@` sign the same as they were with custom defined entities.
-The entire pattern must also be inside of quotes because `@` is a reserved symbol in yaml.
-
-For a full list of the built-in entities, click [here](Included-Entities).
-
-## Using Regex With Entity Patterns
+### Regex *With* Entity Patterns
 
 Discovery definitions allow you to use regex when composing entities out of other entities.
 For more information on regex patterns, click [here](Entity-Regex-Patterns).
@@ -167,22 +184,6 @@ In the example above, we check that the year is after 1990 to be considered vali
 
 Validation functions use Python expressions.
 The entity is available in the expression as the variable `entity`.
-
-## `regex`
-
-```yaml
-entities:
-  id_entity:
-    regex: '\w+-\d+'  # wrap your regex string in single quotes!
-```
-
-Discovery also allows you to define your entities with a regex pattern.
-Instead of providing a word bank for your entity definition, include the key `regex` followed by a valid regex string.
-Due to the limitations of yaml, it is best to wrap your regex string in single quotes.
-
-Note that Discovery will automatically wrap your regex patter with `^` and `$` to denote complete string matches. To use more complex regex flags or disable this behavior, you can specify `EXPLICIT_REGEX=True` on Discovery launch.
-
-If you'd like to utilize regex patterns across spaces, it's best to have multiple regex tokens that act on a single string (without spaces) and then apply more complex logic via formatting or validation using a composite entity comprising your individual regex entities.
 
 ## `->` (replacements)
 
