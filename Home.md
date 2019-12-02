@@ -11,6 +11,9 @@ Here you will find detailed documentation on how to customize Discovery.
   * * [Built-in Entities](Included-Entities)
   * [Custom JSON / Slot-Filling](Customizing-Discovery-Payload)
   * [A Complete Example](Complete-Example)
+* Testing a Discovery Interpreter
+  * [Testing Overview](Testing-Interpreters)
+  * [Testing Interactively](Interactive-SDK)
 
 To see where the project is headed, checkout our [Roadmap](Roadmap).
 
