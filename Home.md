@@ -14,6 +14,7 @@ Here you will find detailed documentation on how to customize Discovery.
 * Testing a Discovery Interpreter
   * [Testing Overview](Testing-Interpreters)
   * [Testing Interactively](Interactive-SDK)
+* [Building and Testing a Financial Product Interpreter](Building-and-Testing-a-Financial-Product-Interpreter)
 
 To see where the project is headed, checkout our [Roadmap](Roadmap).
 
