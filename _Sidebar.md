@@ -5,6 +5,7 @@
   * [Entities](Entity-Definitions)
     * [Entity Regex](Entity-Regex-Patterns)
     * [Built-in Entities](Included-Entities)
+    * [Dealing with Capitalization](Dealing-with-capitalization)
   * [Slot-Filling JSON](Customizing-Discovery-Payload)
   * [Complete Example](Complete-Example)
 * Testing
