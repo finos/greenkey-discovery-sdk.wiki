@@ -96,18 +96,24 @@ This would list all matching entities that were discovered.
 
 ### Default Values
 
-You can supply default values to the schema, so that something will populate even if no entity is discovered, like so:
+You can supply default entity values to the schema, and Discovery will use these to populate entity slots for entities that did not appear in the transcript.
+
+> NOTE: For default entities to work, Discovery must find at least one valid entity in your transcript. If no entities were found at all, Discovery will not return your custom json for a given intent.
+
+Default entities are illustrated here, where the `food_order` intent assumes the customer wants a "water" with their order, unless otherwise specified:
 
 ```yaml
 intents:
   food_order:
     entities:
       - food_item
+      - drink_item
     schema:
       return_json:
         food: "@food_item"
+        drink: "@drink_item"
       default_entity_values:
-        food_item: "pasta"
+        drink_item: water
 ```
 
 ### Accessing Entity Properties with Dot Notation
