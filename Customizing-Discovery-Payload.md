@@ -94,7 +94,7 @@ This would list all matching entities that were discovered.
 }
 ```
 
-### Default Values
+### Default Entity Values
 
 You can supply default entity values to the schema, and Discovery will use these to populate entity slots for entities that did not appear in the transcript.
 
