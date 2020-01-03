@@ -1,0 +1,117 @@
+Discovery has an interactive CLI SDK for rapid testing. You can launch it as follows:
+
+```bash
+$ INTERPRETER_DIRECTORY=examples/calling_room python
+```
+
+A python session will open up. From here, import the SDK into the main namespace:
+
+```bash
+Python 3.7.0
+>>> from cli_sdk import *
+```
+
+From here, you can run several commands to interact with Discovery interpreters.
+
+### Launch Discovery
+
+```
+>>> start()
+Limiting domains to calling_room
+Launching Discovery from Container: docker run --rm -d --name discovery-dev -v [REDACTED]:/custom -p 1234:1234 -e GKT_USERNAME=[REDACTED] -e GKT_SECRETKEY=[REDACTED] -e GKT_API=https://scribeapi.greenkeytech.com/ -e NUMBER_OF_INTENTS=1 -e MAX_NUMBER_OF_ENTITIES=100 -e LOG_LEVEL=debug -e TRAIN_MODELS=False -e PORT=1234 -e USE_BUILT_IN_QUOTES=False -e DISCOVERY_DOMAINS=calling_room docker.greenkeytech.com/discovery:[REDACTED]
+
+6edc608b87296e0f4f757cbe7659f43cb0f94280e720766c5225aacc2e5c2187
+Discovery Launched!
+```
+
+### Run a transcript through Discovery
+
+#### Full response
+```
+>>> get_response('calling_room', "i'm in eleven f")
+{
+  "calling_room": {
+    "room_number": "11 F"
+  },
+  "identified_quotes": [],
+  "identified_trades": [],
+  "intents": [
+    {
+      "entities": [
+        {
+          "label": "room_number",
+          "matches": [
+            {
+              "endTimeSec": 0.0,
+              "interpreted_transcript": "eleven f",
+              "lattice_path": [
+                [
+                  2,
+                  0,
+                  null
+                ],
+                [
+                  3,
+                  0,
+                  null
+                ]
+              ],
+              "probability": 1.0,
+              "startTimeSec": 0.0,
+              "value": "11 F"
+            }
+          ]
+        }
+      ],
+      "label": "calling_room",
+      "probability": 1.0
+    }
+  ],
+  "transcript": "i'm in eleven f"
+}
+```
+
+#### Schema response
+
+```
+>>> get_schema('calling_room', 'calling_room', "i'm in eleven f")
+{
+  "room_number": "11 F"
+}
+```
+
+#### Entity list
+
+```
+>>> get_entities('calling_room', "i'm in eleven f")
+        entity value    tokens indices
+0  room_number  11 F  eleven f  [2, 3]
+```
+
+#### Token list
+
+```
+>>> get_tokens('calling_room', "i'm in eleven f")
+==========================================================================================================================================================================
+     start      stop                                                                   entities                                                                      words
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+       0.0       0.0                                                                       None                                                                        i'm
+       0.0       0.0                                                                       None                                                                         in
+       0.0       0.0                                                                        NUM                                                                     eleven
+       0.0       0.0                                                                     LETTER                                                                          f
+==========================================================================================================================================================================
+```
+
+### Reload the config as you make changes
+
+```
+>>> reload()
+```
+
+### Shutdown Discovery
+
+```
+>>> stop()
+Shutting down Discovery
+discovery-dev
+```
