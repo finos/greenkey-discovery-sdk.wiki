@@ -28,7 +28,7 @@ Discovery Launched!
 
 #### Full response
 ```
->>> get_response('calling_room', "i'm in eleven f")
+>>> print(get_response('calling_room', "i'm in eleven f"))
 {
   "calling_room": {
     "room_number": "11 F"
@@ -74,7 +74,7 @@ Discovery Launched!
 #### Schema response
 
 ```
->>> get_schema('calling_room', 'calling_room', "i'm in eleven f")
+>>> print(get_schema('calling_room', 'calling_room', "i'm in eleven f"))
 {
   "room_number": "11 F"
 }
