@@ -71,6 +71,8 @@ g k -> GK
 gk
 ```
 
+You can use our provided [generate_ticker_file](#scripts) script to create these files
+
 You will need to rename the file based on instructions specific to your product class.
 
 1. Copy your file into a custom Discovery image
@@ -107,5 +109,52 @@ Once you launch the SDK, set the schema key on the side bar to `interpreted_quot
 
 With your test cases defined, follow our [testing instructions](Testing-Interpreters) to evaluate your interpreter after you feel comfortable having tested it via the interactive SDK.
 
+---
 
+# Scripts
+
+#### `util/generate_ticker_file.py`
+
+1) Create a companies.csv file with two columns for company name and ticker:
+
+```
+company name, ticker
+corp one, ABC
+corp two, DEV
+three, GHI
+```
+
+2) Generate a company -> ticker mapping:
+
+```
+python util/generate_ticker_list.py companies.csv
+```
+
+and you get a file like this called `companies.txt`:
+
+```
+corp two -> DEV
+corp one -> ABC
+three -> GHI
+```
+
+3) Generate a ticker -> ticker mapping:
+
+```
+python util/generate_ticker_file.py companies.csv --tickers_only
+```
+
+and you'll get a file like this called `companies_tickers.txt`:
+
+```
+d e v -> DEV
+a b c -> ABC
+g h i -> GHI
+```
+
+4) If you wish to use both files for entity definitions, simply combine them.
+
+```
+cat companies_tickers.txt >> companies.txt
+```
 
