@@ -28,7 +28,7 @@ Discovery Launched!
 
 #### Full response
 ```
->>> print(get_response('calling_room', "i'm in eleven f"))
+>>> get_response('calling_room', "i'm in eleven f")
 {
   "calling_room": {
     "room_number": "11 F"
@@ -71,13 +71,29 @@ Discovery Launched!
 }
 ```
 
+##### Capture the response in a variable
+
+```
+>>> response = get_response('calling_room', "i'm in eleven f", raw_data=True)
+>>> response
+{'transcript': "i'm in eleven f", 'intents': [{'label': 'calling_room', 'probability': 1.0, 'entities': [{'label': 'room_number', 'matches': [{'value': '11 F', 'probability': 1.0, 'lattice_path': [[2, 0, None], [3, 0, None]], 'startTimeSec': 0.0, 'endTimeSec': 0.0, 'interpreted_transcript': 'eleven f'}]}]}], 'calling_room': {'room_number': '11 F'}, 'identified_quotes': [], 'identified_trades': []}
+```
+
 #### Schema response
 
 ```
->>> print(get_schema('calling_room', 'calling_room', "i'm in eleven f"))
+>>> get_schema('calling_room', 'calling_room', "i'm in eleven f")
 {
   "room_number": "11 F"
 }
+```
+
+##### Capture the response in a variable
+
+```
+>>> response = get_schema('calling_room', 'calling_room', "i'm in eleven f", raw_data=True)
+>>> response
+{'room_number': '11 F'}
 ```
 
 #### Entity list
@@ -91,7 +107,7 @@ Discovery Launched!
 #### Token list
 
 ```
->>> print(get_tokens('calling_room', "i'm in eleven f"))
+>>> get_tokens('calling_room', "i'm in eleven f")
 ==========================================================================================================================================================================
      start      stop                                                                   entities                                                                      words
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
