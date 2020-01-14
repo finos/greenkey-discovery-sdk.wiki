@@ -15,6 +15,7 @@
 ### Q4
 - 🔲 FDC3 output format
 
+---
 
 ## 2019
 
