@@ -109,7 +109,6 @@ See how much of the transcript is recognized by defined entities
 
 ```
 >>> get_token_coverage("calling_room", "I'm in room eleven f")
->>> get_token_coverage("calling_room", "I'm in room eleven f")
 
     Recognized parts of the transcript are denoted with '*'
     
