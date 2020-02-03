@@ -13,6 +13,7 @@ At the very least, an intent must either have an `examples` property, an `entiti
 [`required_entities`](#required_entities)
 [`schema`](#schema)
 [`domain`](#domain)
+[`hyperparameters`](#hyperparameters)
 
 ### `examples`
 
