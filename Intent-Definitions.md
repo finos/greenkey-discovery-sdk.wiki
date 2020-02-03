@@ -144,3 +144,47 @@ curl -X POST http://localhost:1234/discover \
      -H "Content-Type: application/json" \
      -d '{"retainLattice":"false", "domains":["directions"], "transcript": "drive me to fifty five west monroe"}'
 ```
+
+### `hyperparameters`
+
+
+The slot-filling heuristic used in discovery for schema population can be tuned using several hyperparameters. The heuristic scores sets of entities using these hyperparameters, where a positive value increases the score and the likelihood that that set of entities will be used to populated the slots discovery is attempting to fill in the schema. These parameters should be tuned to increase coverage for a development or test set. A brief description of these options is below.
+
+#### Available options
+parameter|default|description
+-|-|-
+prefer_longer_output|1.0|With this set to a positive value, entities with longer output are preferred. An entity with output `ABC corporation` would be preferred over one that merely outputs `ABC`.
+prefer_capturing_interpreted_transcripts|0.0|A positive value for this parameter biases the slot-filling heuristic to capture or cover more of the input transcript.
+prefer_ordered_matches|1.0|A positive value for this parameter biases the slot-filling heuristic toward entities which are ordered.
+prefer_longer_lattices|1.0|This parameter biases our heuristic toward entities with longer lattices.
+prefer_more_entities|1.0|This biases the heuristic toward capturing more entities. Three entities `A`, `B`, and `C` would be prefered over one entity `ABC` with this set to a positive value.
+prefer_fewer_gaps|0.0|A positive value biases the heuristic against entities which interlock. Given input `ABC`, this would penalize entities `AC` and `B` as candidates.
+entity_tuple_threshold|0.5|This threshold discards possible candidates with fewer than the threshold times the maximum number of possible, non-overlapping entities.
+greedy_entity_population|True|When true, a greedy algorithm is used selecting entities for slot filling. When false, an exhaustive combinatorial search is performed.
+beam_width|200|This chooses the maximum number of possible sets of entities to consider for slot filling when the greedy algorithm is active.
+
+#### Example usage
+Here is a example for how slot-filling hyperparameters are provided inside the intent yaml file.
+```yaml
+intents:
+  my_intent:
+    domain: a_domain
+    file:
+      - examples_file.txt
+    examples:
+      - "@entity_A @entity_B?"
+    schema:
+      return_json:
+        entity_A: "@entity_A"
+        entity_B: "@entity_B"
+    required_entities: "@entity_A"
+    discovered_entities_validation: "my_intent_validation.py"
+    hyperparameters:
+      - prefer_fewer_gaps: 6.0
+      - prefer_longer_lattices: 1.0
+      - prefer_capturing_interpreted_transcripts: 1.0
+      - prefer_longer_output: 0.0
+      - prefer_ordered_matches: 1.0
+      - prefer_more_entities: 1.0
+      - greedy_entity_population: false
+```
