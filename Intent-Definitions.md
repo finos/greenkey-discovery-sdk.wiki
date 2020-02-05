@@ -161,7 +161,7 @@ prefer_longer_lattices|1.0|This parameter biases our heuristic toward entities w
 prefer_more_entities|1.0|This biases the heuristic toward capturing more entities. Three entities `A`, `B`, and `C` would be prefered over one entity `ABC` with this set to a positive value.
 prefer_fewer_gaps|0.0|A positive value biases the heuristic against entities which interlock. Given input `ABC`, this would penalize entities `AC` and `B` as candidates.
 entity_tuple_threshold|0.5|This threshold discards possible candidates with fewer than the threshold times the maximum number of possible, non-overlapping entities.
-greedy_entity_population|True|When true, a greedy algorithm is used selecting entities for slot filling. When false, an exhaustive combinatorial search is performed.
+greedy_entity_population|true|When true, a greedy algorithm is used selecting entities for slot filling. When false, an exhaustive combinatorial search is performed.
 beam_width|200|This chooses the maximum number of possible sets of entities to consider for slot filling when the greedy algorithm is active.
 
 #### Example usage
