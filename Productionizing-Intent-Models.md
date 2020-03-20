@@ -20,7 +20,7 @@ docker cp discovery-dev:/scribe/discovery_models/models/model_[DOMAIN].bin ./
 
 ## 2. Preparing your model for production
 
-Since docker images are the primary way to publish an artifact to go into production with the gk k8s stack, the following talks through how to make a docker image that includes your new classifier model.
+Since docker images are the primary way to publish an artifact to go into production with the gk k8s stack, the following steps describe how to make a docker image that includes your new classifier model.
 
 First, make a dockerfile for this step
 
