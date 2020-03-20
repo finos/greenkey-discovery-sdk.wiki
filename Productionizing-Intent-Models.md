@@ -11,9 +11,9 @@ First, launch discovery with your custom intent using the tooling from the green
 DISCOVERY_DOMAINS=[DOMAIN] python3 launch_discovery.py [interpreter-folder]
 ```
 
-Second, watch docker logs of the discovery container until you see the message `Starting up discovery server on port [PORT]`
+Second, watch the discovery docker container until you see the message `Starting up discovery server on port [PORT]`.
 
-Third, docker copy the model out
+Third, docker copy the model out of the container to your working directory.
 ```shell
 docker cp discovery-dev:/scribe/discovery_models/models/model_[DOMAIN].bin ./
 ```
