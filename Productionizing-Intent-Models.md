@@ -22,20 +22,20 @@ docker cp discovery-dev:/scribe/discovery_models/models/model_[DOMAIN].bin ./
 
 Since docker images are the primary way to publish an artifact to go into production with the gk k8s stack, the following steps describe how to make a docker image that includes your new classifier model.
 
-First, make a dockerfile for this step
+First, make a dockerfile to add in your model.
 
 ```Dockerfile
 FROM docker.greenkeytech.com/discovery:[GK_IMAGE_TAG]
 COPY ./model_[DOMAIN].bin /scribe/discovery_models/pre-trained-models/
 ```
 
-Second, build the image locally
+Second, build the image locally.
 
 ```shell
 docker build . -f [DOCKERFILE] -t [DOCKER_REGISTRY]/[IMAGE_NAME]:[IMAGE_TAG]
 ```
 
-Third, push the new docker image to a registry
+Third, push the new docker image to a registry.
 
 ```shell
 docker push [DOCKER_REGISTRY]/[IMAGE_NAME]:[IMAGE_TAG]
