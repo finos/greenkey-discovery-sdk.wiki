@@ -2,7 +2,9 @@
 
 This procedure is designed for clients with domains containing more than one intent who would benefit from having an intent classifier. While this classifier will be re-built on discovery launch, you can package this into your discovery image to reduce the time to container readiness to make your intent classifier production ready.
 
-We strongly recommend collapsing to one intent wherever possible to avoid text classifier errors impacting performance in production
+We strongly recommend collapsing to one intent wherever possible to avoid text classifier errors impacting performance in production.
+
+> Note that intents will work with your text classifier if they have either `examples` or `entity_patterns` defined.
 
 ## 1. Extracting your intent classification model
 
