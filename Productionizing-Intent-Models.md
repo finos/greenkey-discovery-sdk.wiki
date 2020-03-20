@@ -1,0 +1,42 @@
+# Productionizing your own intent classification models
+
+This procedure is designed for clients with domains with more than one intent who would benefit from having a text classifier.
+
+We strongly recommend collapsing down to one intent wherever possible to avoid text classifier errors impacting performance in production
+
+## 1. Extracting your intent classification model
+
+First, launch discovery with your custom intent using the tooling from the greenkey-discovery-sdk.
+```shell
+DISCOVERY_DOMAINS=[DOMAIN] python3 launch_discovery.py [interpreter-folder]
+```
+
+Second, watch docker logs of the discovery container until you see the message `Starting up discovery server on port [PORT]`
+
+Third, docker copy the model out
+```shell
+docker cp discovery-dev:/scribe/discovery_models/models/model_[DOMAIN].bin ./
+```
+
+## 2. Preparing your model for production
+
+Since docker images are the primary way to publish an artifact to go into production with the gk k8s stack, the following talks through how to make a docker image that includes your new classifier model.
+
+First, make a dockerfile for this step
+
+```Dockerfile
+FROM docker.greenkeytech.com/discovery:[GK_IMAGE_TAG]
+COPY ./model_[DOMAIN].bin /scribe/discovery_models/pre-trained-models/
+```
+
+Second, build the image locally
+
+```shell
+docker build . -f [DOCKERFILE] -t [DOCKER_REGISTRY]/[IMAGE_NAME]:[IMAGE_TAG]
+```
+
+Third, push the new docker image to a registry
+
+```shell
+docker push [DOCKER_REGISTRY]/[IMAGE_NAME]:[IMAGE_TAG]
+```

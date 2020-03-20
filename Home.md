@@ -16,6 +16,7 @@ Here you will find detailed documentation on how to customize Discovery.
   * [Testing Interactively in a Browser](Interactive-SDK)
   * [Testing Interactively via the Command Line](Discovery-CLI-SDK)
 * [Building and Testing a Financial Product Interpreter](Building-and-Testing-a-Financial-Product-Interpreter)
+* [Deploying intent classifier models in production](Productionizing-Intent-Models)
 
 To see where the project is headed, checkout our [Roadmap](Roadmap).
 
