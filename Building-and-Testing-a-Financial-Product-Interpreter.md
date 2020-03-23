@@ -78,7 +78,7 @@ You will need to rename the file based on instructions specific to your product 
 1. Copy your file into a custom Discovery image
 
 ```
-echo "FROM docker.greenkeytech.com/discovery:latest \n COPY client_provided_tickers.txt [interpreter-path] > Dockerfile \
+echo "FROM docker.greenkeytech.com/discovery:latest \n COPY client_provided_tickers.txt [interpreter-path]" > Dockerfile \
   &&  docker build . -t docker.greenkeytech.com/discovery:[custom-tag]
 ```
 
