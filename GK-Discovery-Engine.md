@@ -43,11 +43,17 @@ Discovery works by first classifying strings into "intents."
 An "intent" is a command that gets triggered by a particular set of words.
 For example, imagine a user says, "Open Google Chrome." The intent of this sentence is for the computer to open an application.
 
+Intents can be *any* label attached to unstructured text. You can leverage intents to tag events in a conversation like client inquiries or classify a portion of the conversation into a topic.
+
+GreenKey's Intent models are machine-learned, [transformer-based](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html) models.
+
 ### Entities
 The next step is to extract out "entities" from a sentence.
 An "entity" is an individual piece of a command statement that provides details about the command.
 In the previous example, we would say there is one entity, "Google Chrome".
 The command to "open" a program is meaningless without the detail of which program to open.
+
+GreenKey's Entity models combine both rule-based entities and machine-learned, [transformer-based](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html) entities. Discovery allows you to even apply rule-based formatting and validation rules on-top of transformer-based entity models, so you can set logical guidelines for what data is acceptable.
 
 ### Slot-filling
 For many conversational segments, a single entity form could map to many meanings, and vice-versa. However, applications are typically looking for a set number of structured fields. In our example of "Google Chrome", both "Google" and "Chrome" could be viable entities on their own, but "Google Chrome" is obviously the preferred entity in this case. Discovery uses an algorithm with several hyperparameters that decide that "Google Chrome" is the best entity to choose over the individual components. These hyperparameters may differ from one context to another.
