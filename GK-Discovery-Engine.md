@@ -13,21 +13,6 @@ Discovery can be useful for a variety of applications such as:
 - Populating forms with a voice or text command
 - Analyzing the content of conversations
 
-## Why Does Discovery Work Well with Voice Transcription?
-
-If you're interested in building a voice command or searching for a particular pattern from transcription, you may assume you can work off of a transcript like:
-
-```text
-Turn right and stop at nine west monroe street
-```
-
-In reality, noisy environments and dense language can reduce transcription accuracy. Our transcription engines produce a large number of phonetic possibilities. Scribe Discovery searches this network of phonetic possibilities to find your target phrases or voice commands even in inaccurate transcripts. In the example above, Discovery could handle for transcription errors like these:
-
-```text
-Turn right and stop at none west monroe street
-Turn rite and stop at none best monroe sweet
-```
-
 ## How Discovery Works
 
 Discovery performs several steps in intent-slot filling:
@@ -60,6 +45,23 @@ For many conversational segments, a single entity form could map to many meaning
 
 ---
 
+## Why Does Discovery Work Well with Voice Transcription?
+
+If you're interested in building a voice command or searching for a particular pattern from transcription, you may assume you can work off of a transcript like:
+
+```text
+Turn right and stop at nine west monroe street
+```
+
+In reality, noisy environments and dense language can reduce transcription accuracy. Our transcription engines produce a large number of phonetic possibilities. Scribe Discovery searches this network of phonetic possibilities to find your target phrases or voice commands even in inaccurate transcripts. In the example above, Discovery could handle for transcription errors like these:
+
+```text
+Turn right and stop at none west monroe street
+Turn rite and stop at none best monroe sweet
+```
+
+---
+
 ### Example: Giving Directions
 Sometimes entities are easy to determine.
 Consider the command, "Turn right."
@@ -75,7 +77,7 @@ We can imagine it would be possible to do so successfully if the address was alw
 There is a chance that the prior command could have been transcribed as, "Turn right and stop at *none* west monroe street," because of the similarities in pronunciation of the words "nine" and "none".
 This is where the Discovery Engine becomes essential in parsing out entities of commands.
 
-Scribe's Discovery Engine uses fuzzy logic to detect patterns in text, even on audio that has been incorrectly transcribed, so long as the audio was transcribed with the Scribe Voice-to-Text Service.
+GK's Discovery Engine uses fuzzy logic to detect patterns in text, even on audio that has been incorrectly transcribed.
 
 ---
 To get the most out of Discovery, you will need to know how to define your own intents, which is done with a `definitions.yaml` file. You will also need to know how to define the entities associated with your intents before Discovery can properly find and label them.
