@@ -88,4 +88,4 @@ If you want to try it out, read about how to quickly [Deploy Discovery](https://
 
 Our [Discovery SDK](https://github.com/finos-voice/greenkey-discovery-sdk) gives you complete end-to-end examples to get you started building your own interpreter.
 
-The Scribe Discovery engine is packaged as part of our GreenKey [Focus](https://docs.greenkeytech.com/) product offering. 
+The Discovery engine is packaged as part of our GreenKey [Focus](https://docs.greenkeytech.com/) product offering. 
