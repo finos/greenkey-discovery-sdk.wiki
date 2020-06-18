@@ -61,25 +61,6 @@ Turn rite and stop at none best monroe sweet
 ```
 
 ---
-
-### Example: Giving Directions
-Sometimes entities are easy to determine.
-Consider the command, "Turn right."
-We can deduce that for the command "Turn" there will be only one entity, which will be the direction one is meant to turn.
-For this entity, there are only two possible options, "right" and "left."
-Interpreting a command like "Turn right" would therefore be relatively easy to code with a handful of `if` statements.
-
-Now consider the command, "Turn right and stop at nine west monroe street" This command contains an address as a entity.
-Detecting an address is a much more difficult entity to manage.
-We can imagine it would be possible to do so successfully if the address was always presented correctly and in a predetermined format, however, with text transcribed from audio this is not always the case.
-
-
-There is a chance that the prior command could have been transcribed as, "Turn right and stop at *none* west monroe street," because of the similarities in pronunciation of the words "nine" and "none".
-This is where the Discovery Engine becomes essential in parsing out entities of commands.
-
-GK's Discovery Engine uses fuzzy logic to detect patterns in text, even on audio that has been incorrectly transcribed.
-
----
 To get the most out of Discovery, you will need to know how to define your own intents, which is done with a `definitions.yaml` file. You will also need to know how to define the entities associated with your intents before Discovery can properly find and label them.
 
 To learn how to make your own `definitions.yaml` file, click [here](Definition-File-Overview).
