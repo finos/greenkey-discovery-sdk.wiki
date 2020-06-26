@@ -33,8 +33,6 @@ Discovery Launched!
   "calling_room": {
     "room_number": "11 F"
   },
-  "identified_quotes": [],
-  "identified_trades": [],
   "intents": [
     {
       "entities": [
