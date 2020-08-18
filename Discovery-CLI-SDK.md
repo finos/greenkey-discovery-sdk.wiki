@@ -1,6 +1,7 @@
 Discovery has an interactive CLI SDK for rapid testing. You can launch it as follows:
 
 ```bash
+$ export LICENSE_KEY=your_license_key
 $ INTERPRETER_DIRECTORY=examples/calling_room python
 ```
 
