@@ -5,6 +5,13 @@ $ export LICENSE_KEY=your_license_key
 $ INTERPRETER_DIRECTORY=examples/calling_room python
 ```
 
+If you would like to test a pre-built model, make a local dummy directory:
+
+```
+$ mkdir -p models/equities/custom
+$ INTERPRETER_DIRECTORY=models/equities python
+```
+
 A python session will open up. From here, import the SDK into the main namespace:
 
 ```bash
