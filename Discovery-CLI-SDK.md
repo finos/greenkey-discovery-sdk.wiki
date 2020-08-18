@@ -140,7 +140,30 @@ See how much of the transcript is recognized by defined entities
 ### Reload the config as you make changes
 
 ```
->>> reload()
+>>> restart()
+```
+
+### Test a pre-built interpreter
+
+Our financial interpreters use the `interpreted_quote` key to output common entities:
+
+```
+>>> get_schema("equities", "interpreted_quote", "AAPL @ 55.8 in 2m")
+```
+
+```
+{
+  "direction": "",
+  "price": "55.80",
+  "product": "AAPL",
+  "product_class": {
+    "label": "equities"
+  },
+  "quantity": "2M",
+  "tickers": [
+    "AAPL"
+  ]
+}
 ```
 
 ### Shutdown Discovery
