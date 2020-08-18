@@ -149,9 +149,6 @@ Our financial interpreters use the `interpreted_quote` key to output common enti
 
 ```
 >>> get_schema("equities", "interpreted_quote", "AAPL @ 55.8 in 2m")
-```
-
-```
 {
   "direction": "",
   "price": "55.80",
