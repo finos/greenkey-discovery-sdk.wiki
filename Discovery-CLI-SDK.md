@@ -2,14 +2,14 @@ Discovery has an interactive CLI SDK for rapid testing. You can launch it as fol
 
 ```bash
 $ export LICENSE_KEY=your_license_key
-$ INTERPRETER_DIRECTORY=examples/calling_room python
+$ INTERPRETER_DIRECTORY=examples/calling_room python3
 ```
 
 If you would like to test a pre-built model, make a local dummy directory:
 
 ```
 $ mkdir -p models/equities/custom
-$ INTERPRETER_DIRECTORY=models/equities python
+$ INTERPRETER_DIRECTORY=models/equities python3
 ```
 
 A python session will open up. From here, import the SDK into the main namespace:
