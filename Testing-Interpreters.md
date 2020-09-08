@@ -8,6 +8,10 @@ Example test file:
  
 ```
 # Comments are ignored
+# You can limit the domain and intent of your tests 
+domain_whitelist: my_domain
+intent_whitelist: my_intent
+
 test: {name of test}
 transcript: {transcript you want to parse}
 {entity 1}: {value}
