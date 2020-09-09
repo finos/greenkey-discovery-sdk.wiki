@@ -69,7 +69,7 @@ intent: {expected intent}
 
 `test_discovery.py` assumes that `path_to_your_interpreter` contains a `custom` directory with your actual interpreter files.
 
-You can include the extension when specifying your test file if you wish, or use wildcard names (with quotes) or spaces to specify multiple files (e.g. `"test*"` or `test1 test2`)
+You can include the extension when specifying your test file if you wish, or use wildcard names (with quotes), spaces, or commas to specify multiple files (e.g. `"test*"`, `test1 test2`, or `test1, test2`)
 
 For the `digit` example, you can run the tests as follows:
 
