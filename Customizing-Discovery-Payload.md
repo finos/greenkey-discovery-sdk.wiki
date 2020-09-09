@@ -86,11 +86,11 @@ intents:
         food: ["@food_item"]
 ```
 
-This would list all matching entities that were discovered.
+This would list all matching entities that were discovered. Note that the list of "matching entities" will only include unique, non-overlapping matches. A `food_item` entity detecting `apple`, `green apple`, and `orange` on the transcript `green apple and orange` would return:
 
 ```json
 {
-  "food": ["salad", "apple", "falafel sandwich"]
+  "food": ["green apple", "orange"]
 }
 ```
 
