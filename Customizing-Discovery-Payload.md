@@ -43,7 +43,7 @@ The above would result in the following payload from discovery:
 
 ```json
 {
-  "food": "The customer wants a salad for table 3".
+  "food": "The customer wants a salad for table 3"
 }
 ```
 
