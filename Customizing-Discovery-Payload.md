@@ -11,6 +11,7 @@ intents:
       - food_item
     schema:
       return_json:
+        formatted_transcript: formatted_transcript
         food: "@food_item"
 ```
 
@@ -20,6 +21,8 @@ The above would result in the following payload from discovery:
   "food": "salad"
 }
 ```
+
+The `formatted_transcript` key exposes your entities under the `formatted_entities` JSON key and the resulting formatted values in the `formatted_transcript`. This key is required if you want to export your custom entities under your JSON schema into CSV format.
 
 ### Interpolating
 
