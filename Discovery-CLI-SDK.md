@@ -170,3 +170,7 @@ Our financial interpreters use the `interpreted_quote` key to output common enti
 Shutting down Discovery
 discovery-dev
 ```
+
+#### Miscellaneous
+
+To limit the number of entities printed set `DISCOVERY_DISPLAY_ROWS` to a positive integer.
