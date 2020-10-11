@@ -2,20 +2,22 @@
 
 Here you will find detailed documentation on how to customize Discovery.
 
-* [Discovery Overview](GK-Discovery-Engine)
-* Building a Discovery Interpreter
-  * [Definition File Overview](Definition-File-Overview)
-  * [Intent Definitions](Intent-Definitions)
-  * [Entity Definitions](Entity-Definitions)
-    * [Entity Regex Patterns](Entity-Regex-Patterns)
+* [Overview](GK-Discovery-Engine)
+* Building
+  * [Definition File](Definition-File-Overview)
+  * [Intents](Intent-Definitions)
+  * [Entities](Entity-Definitions)
+    * [Entity Regex](Entity-Regex-Patterns)
     * [Built-in Entities](Included-Entities)
-  * [Custom JSON / Slot-Filling](Customizing-Discovery-Payload)
-  * [A Complete Example](Complete-Example)
-* Testing a Discovery Interpreter
-  * [Testing Overview](Testing-Interpreters)
-  * [Testing Interactively in a Browser](Interactive-SDK)
-  * [Testing Interactively via the Command Line](Discovery-CLI-SDK)
+    * [Dealing with Capitalization](Dealing-with-capitalization)
+  * [Slot-Filling JSON](Customizing-Discovery-Payload)
+  * [Complete Example](Complete-Example)
+* Testing
+  * [Overview](Testing-Interpreters)
+  * [Interactive SDK](Interactive-SDK)
+  * [CLI SDK](Discovery-CLI-SDK)
 * [Building and Testing a Financial Product Interpreter](Building-and-Testing-a-Financial-Product-Interpreter)
+* [Best Practices for Developing Interpreters](Best-Practices-for-Developing-Interpreters)
 * [Deploying intent classifier models in production](Productionizing-Intent-Models)
 
 To see where the project is headed, checkout our [Roadmap](Roadmap).
