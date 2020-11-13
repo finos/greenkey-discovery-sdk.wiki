@@ -163,6 +163,7 @@ prefer_fewer_gaps|0.0|A positive value biases the heuristic against entities whi
 entity_tuple_threshold|0.5|This threshold discards possible candidates with fewer than the threshold times the maximum number of possible, non-overlapping entities.
 greedy_entity_population|true|When true, a greedy algorithm is used selecting entities for slot filling. When false, an exhaustive combinatorial search is performed.
 beam_width|200|This chooses the maximum number of possible sets of entities to consider for slot filling when the greedy algorithm is active.
+relative_entity_weights  | None | When specified as a dictionary of entity_label:value, this allows one to rank which entities should be preferred during slot filling.
 
 #### Example usage
 Here is a example for how slot-filling hyperparameters are provided inside the intent yaml file.
@@ -188,4 +189,71 @@ intents:
       - prefer_ordered_matches: 1.0
       - prefer_more_entities: 1.0
       - greedy_entity_population: false
+```
+
+#### Using relative_entity_weights to direct slot filling preferences
+
+If the same string matches multiple possible entities (as is common for street names or interest rate swaps), you may wish to direct discovery to prefer to match one kind of entity over another.
+
+You can direct discovery how to do this with `relative_entity_weights`.
+
+For a maturity `3m` and a quantity `3m`, you can prefer the maturity over the quantity with the following:
+
+```json
+---
+entities:
+  dummy_maturity:
+    - 3m
+  dummy_quantity:
+    - 3m
+intents:
+  foo:
+    domain: foo
+    entity_patterns:
+      - "@dummy_maturity @dummy_quantity"
+    schema:
+      return_json:
+        formatted_transcript: formatted_transcript
+        maturity: "@dummy_maturity"
+        quantity: "@dummy_quantity"
+    hyperparameters:
+      relative_entity_weights:
+          dummy_quantity: 0.9
+          dummy_maturity: 1.0
+      prefer_more_entities: 0.0
+      prefer_longer_output: 0.0
+      prefer_ordered_matches: 0.0
+      prefer_longer_interpreted_transcript: 0.0
+      prefer_fewer_gaps: 0.0
+      prefer_longer_lattices: 0.0
+```
+Conversely, you can prefer the quantity over the maturity as follows:
+
+```json
+---
+entities:
+  dummy_maturity:
+    - 3m
+  dummy_quantity:
+    - 3m
+intents:
+  foo:
+    domain: foo
+    entity_patterns:
+      - "@dummy_maturity @dummy_quantity"
+    schema:
+      return_json:
+        formatted_transcript: formatted_transcript
+        maturity: "@dummy_maturity"
+        quantity: "@dummy_quantity"
+    hyperparameters:
+      relative_entity_weights:
+          dummy_quantity: 1.0
+          dummy_maturity: 0.9
+      prefer_more_entities: 0.0
+      prefer_longer_output: 0.0
+      prefer_ordered_matches: 0.0
+      prefer_longer_interpreted_transcript: 0.0
+      prefer_fewer_gaps: 0.0
+      prefer_longer_lattices: 0.0
 ```
