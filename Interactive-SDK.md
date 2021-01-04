@@ -19,13 +19,7 @@ CONTAINER ID        IMAGE                                      COMMAND          
 b1543e89f222        docker.greenkeytech.com/discovery:latest   "/scribe/discovery/r  "   58 seconds ago      Up 57 seconds (health: starting)   0.0.0.0:1234->1234/tcp   discovery-dev
 ```
 
-1. Set your domain in your environment
-
-```
-$ export DISCOVERY_DOMAINS=your_domain
-```
-
-1. Launch the interactive SDK
+2. Launch the interactive SDK
 
 ```
 $ streamlit run interactive_sdk.py
@@ -35,7 +29,7 @@ Your browser should launch with the interactive SDK. If it doesn't, navigate to 
 
 ## Using the interactive SDK
 
-1. Select your domain and intent
+1. Select your intent
 
 1. Set the schema key on the left-hand side
 
