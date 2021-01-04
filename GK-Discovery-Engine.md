@@ -13,18 +13,18 @@ Discovery can be useful for a variety of applications such as:
 - Populating forms with a voice or text command
 - Analyzing the content of conversations
 
-## How Discovery Works
+## How Discovery Works as Part of the GK Stack
 
-Discovery performs several steps in intent-slot filling:
+At GK, our stack performs several steps in intent-slot filling:
 
-1) Discovery takes a transcription as input, and determines the "intent" of that transcript.
+1) NLProcessor takes a transcription as input, and determines the "intent" of that transcript.
 
 2) Discovery then searches for "entities" relevant to that intent.
 
 3) Finally, Discovery uses an algorithm to pick the set of all recognized entities and populates a JSON schema with this information.
 
 ### Intents
-Discovery works by first classifying strings into "intents."
+First, NLProcessor classifies strings into "intents."
 An "intent" is a command that gets triggered by a particular set of words.
 For example, imagine a user says, "Open Google Chrome." The intent of this sentence is for the computer to open an application.
 
@@ -33,7 +33,7 @@ Intents can be *any* label attached to unstructured text. You can leverage inten
 GreenKey's Intent models are machine-learned, [transformer-based](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html) models.
 
 ### Entities
-The next step is to extract out "entities" from a sentence.
+Next, Discovery extracts out "entities" from a sentence.
 An "entity" is an individual piece of a command statement that provides details about the command.
 In the previous example, we would say there is one entity, "Google Chrome".
 The command to "open" a program is meaningless without the detail of which program to open.
