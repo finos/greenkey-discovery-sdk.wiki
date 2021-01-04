@@ -25,8 +25,7 @@ From here, you can run several commands to interact with Discovery interpreters.
 
 ```
 >>> start()
-Limiting domains to calling_room
-Launching Discovery from Container: docker run --rm -d --name discovery-dev -v [REDACTED]:/custom -p 1234:1234 -e GKT_USERNAME=[REDACTED] -e GKT_SECRETKEY=[REDACTED] -e GKT_API=https://scribeapi.greenkeytech.com/ -e NUMBER_OF_INTENTS=1 -e MAX_NUMBER_OF_ENTITIES=100 -e LOG_LEVEL=debug -e TRAIN_MODELS=False -e PORT=1234 -e USE_BUILT_IN_INTERPRETERS=False -e DISCOVERY_DOMAINS=calling_room docker.greenkeytech.com/discovery:[REDACTED]
+Launching Discovery from Container: docker run --rm -d --name discovery-dev -v [REDACTED]:/custom -p 1234:1234 -e GKT_USERNAME=[REDACTED] -e GKT_SECRETKEY=[REDACTED] -e GKT_API=https://scribeapi.greenkeytech.com/ -e NUMBER_OF_INTENTS=1 -e MAX_NUMBER_OF_ENTITIES=100 -e LOG_LEVEL=debug -e TRAIN_MODELS=False -e PORT=1234 -e USE_BUILT_IN_INTERPRETERS=False docker.greenkeytech.com/discovery:[REDACTED]
 
 6edc608b87296e0f4f757cbe7659f43cb0f94280e720766c5225aacc2e5c2187
 Discovery Launched!
