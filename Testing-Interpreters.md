@@ -8,8 +8,7 @@ Example test file:
  
 ```
 # Comments are ignored
-# You can limit the domain and intent of your tests 
-domain_whitelist: my_domain
+# You should specify the intent of your tests 
 intent_whitelist: my_intent
 
 test: {name of test}
@@ -47,19 +46,9 @@ schema: {"quantity": {"value": "10"}}
 
 For voice transcripts, ensure that your *transcripts are unformatted, text with numbers spelled out*. Your target entities should be [lower-cased](Dealing-with-capitalization) in the test transcript. Formatting will be taken care of by your entities, and the output from transcription engines will be unformatted.
 
-At the top of the `tests.txt` file, you can add "whitelists" to narrow Discovery to a particular set of intents or domains.
+At the top of the `tests.txt` file, you should specify your intent.
 
 In the above example, setting `intent_whitelist: digit` forces discovery to only look for entities associated with the intent `digit`.
-
-You can also do a `domain_whitelist`, to only allow the intents that belong to a certain domain. Comma separate values if you have multple.
-
-If you are using Discovery primarily as an intent classifier, you may list the "intent" as a property to be tested in the `tests.txt`:
-
-```
-test: {name of test}
-transcript: {transcript you want to parse}
-intent: {expected intent}
-```
 
 ## Executing Test Cases
 
@@ -122,9 +111,6 @@ $ python3 launch_discovery.py examples/digit/custom
 
 # Prevent shutdown after testing, if desired
 $ export SHUTDOWN_DISCOVERY="False"
-
-# Set DISCOVERY_DOMAINS to limit scope of tests
-$ export DISCOVERY_DOMAINS="digit"
 
 $ python3 test_discovery.py examples/digit tests
 ``` 
