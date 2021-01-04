@@ -12,7 +12,6 @@ At the very least, an intent must either have an `examples` property, an `entiti
 [`entity_patterns`](#entity_patterns)
 [`required_entities`](#required_entities)
 [`schema`](#schema)
-[`domain`](#domain)
 [`hyperparameters`](#hyperparameters)
 
 ### `examples`
@@ -112,39 +111,6 @@ intents:
 Discovery output for an intent can be customized to contain entity names by specifying the `schema` property.
 You can find more information on this on the [Customizing Discovery Payload](Customizing-Discovery-Payload) page.
 
-### `domain`
-
-#### NOTE: Domains are now *required* for all intents
-
-```yaml
-intents:
-  location:
-    domain: directions
-    examples:
-      - "I live at @address"
-      - "Turn right at @address"
-      - "Please take me to @address"
-  license_plate:
-    domain: safety
-    examples:
-      - "in pursuit of vehicle license @license_plate"
-      - "the plates are @license_plate"
-      - "he is driving a red car @license_plate"
-```
-
-Intents can also be grouped into "domains."
-This can be useful for aiding Discovery in intent classification for users that have many different intents.
-You can include the domain in a request to Discovery, which will limit Discovery to only search for intents that belong to that particular domain.
-
-The following shows an intent configuration file with two different intents that belong to two different domains.
-In actual practice, you would not need to specify domain unless you had many more intents.
-
-
-```bash
-curl -X POST http://localhost:1234/discover \
-     -H "Content-Type: application/json" \
-     -d '{"retainLattice":"false", "domains":["directions"], "transcript": "drive me to fifty five west monroe"}'
-```
 
 ### `hyperparameters`
 
@@ -170,7 +136,6 @@ Here is a example for how slot-filling hyperparameters are provided inside the i
 ```yaml
 intents:
   my_intent:
-    domain: a_domain
     file:
       - examples_file.txt
     examples:
@@ -208,7 +173,6 @@ entities:
     - 3m
 intents:
   foo:
-    domain: foo
     entity_patterns:
       - "@dummy_maturity @dummy_quantity"
     schema:
@@ -238,7 +202,6 @@ entities:
     - 3m
 intents:
   foo:
-    domain: foo
     entity_patterns:
       - "@dummy_maturity @dummy_quantity"
     schema:
