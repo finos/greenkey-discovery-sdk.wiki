@@ -6,8 +6,7 @@ The Discovery Interactive SDK allows you to test interpreters in real-time.
 
 ```
 $ export LICENSE_KEY=your_license_key
-$ export IN_A_CONTAINER="False"
-$ python launch_discovery.py your_interpreter/custom
+$ python3 launch.py discovery --interpreter-directory your_interpreter/custom
 ```
 
 1. Wait for your container to report `healthy`
