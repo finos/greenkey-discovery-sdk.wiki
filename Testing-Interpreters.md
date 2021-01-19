@@ -54,65 +54,35 @@ In the above example, setting `intent_whitelist: digit` forces discovery to only
 
 1) Edit your `discovery_config.py` to specify your `LICENSE_KEY`, or add it to your environment (`export LICENSE_KEY=XYZ`)
 
-2) Execute `python test_discovery.py path_to_your_interpreter your_test_file` to test your interpreter. `test_discovery.py` launches a Discovery Docker container and performs testing on `your_test_file.txt`, where tests pass if they have defined entities present in the most likely found intent. 
-
-`test_discovery.py` assumes that `path_to_your_interpreter` contains a `custom` directory with your actual interpreter files.
+2) Execute `python test_nlp.py --interpreter-directory path_to_your_interpreter --tests path_to_your_test_file` to test your interpreter. `test_nlp.py` launches a Discovery Docker container and performs testing on `your_test_file.txt`, where tests pass if they have defined entities present in the most likely found intent. 
 
 You can include the extension when specifying your test file if you wish, or use wildcard names (with quotes), spaces, or commas to specify multiple files (e.g. `"test*"`, `test1 test2`, or `test1, test2`)
 
 For the `digit` example, you can run the tests as follows:
 
-`python test_discovery.py examples/digit tests`
+`python test_nlp.py --interpreter-directory examples/digit/custom --tests examples/digit/tests`
 
 And get this output:
 ```
-...
-Discovery Launched!
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
-Loading test file: examples/digit/tests.txt
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+========================================================================== test session starts ===========================================================================
+platform linux -- Python 3.8.5, pytest-6.2.1, py-1.9.0, pluggy-0.13.1
+rootdir: /home/matt/greenkey-discovery-sdk
+plugins: forked-1.3.0, xdist-2.2.0, cov-2.10.1, parallel-0.1.0
+collected 2 items                                                                                                                                                        
 
-Top 5 longest timed tests:
+test_nlp.py ..                                                                                                                                                     [100%]
 
-test_file_name                test_no     test_name                     transcript                         time(ms)
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
-examples/digit/tests.txt      0           dial number                   please dial eight                  14.77
-examples/digit/tests.txt      1           dial number                   press one eight                    9.69
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
-
----
-
-Entity Accuracy: 100.00
-
-(2 / 2) tests passed in 0.02 seconds from examples/digit/tests.txt
-```
-
-If you define intent tests, you'll get a confusion matrix for your intent labels. You can launch the `fruits` example to see this:
-
-`python test_discovery.py examples/fruits tests`
+=========================================================================== 2 passed in 32.63s ===========================================================================
 
 ```
-...
-Confusion Matrix:
-		Actual
-Predicted	correct	inquiry	quote	trade
-	correct	1.0	0.0	0.0	0.0
-	inquiry	0.0	1.0	0.0	0.0
-	quote	0.0	0.0	1.0	0.0
-	trade	0.0	0.0	0.0	1.0
-```
+
 
 ### Launching Discovery Separate from Testing
 You can also launch Discovery separately from testing:
 
-```
+```bash
 # NOTE the path here 
-$ python3 launch_discovery.py examples/digit/custom
-
-# Prevent shutdown after testing, if desired
-$ export SHUTDOWN_DISCOVERY="False"
-
-$ python3 test_discovery.py examples/digit tests
+$ python3 launch.py discovery --interpreter-directory examples/digit/custom
 ``` 
 
 ## Testing with Real Audio
