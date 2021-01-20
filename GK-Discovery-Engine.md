@@ -67,8 +67,6 @@ To learn how to make your own `definitions.yaml` file, click [here](Definition-F
 
 ### Getting Started
 
-If you want to try it out, read about how to quickly [Deploy Discovery](https://docs.greenkeytech.com/discovery-1890af/) on your own machine to develop against it.
-
 Our [Discovery SDK](https://github.com/finos-voice/greenkey-discovery-sdk) gives you complete end-to-end examples to get you started building your own interpreter.
 
 The Discovery engine is packaged as part of our GreenKey [Focus](https://docs.greenkeytech.com/) product offering. 
