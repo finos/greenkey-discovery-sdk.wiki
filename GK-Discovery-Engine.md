@@ -78,7 +78,7 @@ A typical workflow may include the following:
 
 #### Running tests (automatically starts and stops discovery)
 ```bash
-python3 -m pytest --durations=5 --interpreter-directory examples/digit/custom --tests examples/digit/tests.txt
+python3 test_nlp.py --durations=5 --interpreter-directory examples/digit/custom --tests examples/digit/tests.txt
 ```
 
 #### Launching discovery to test with an HTTP client like cURL
