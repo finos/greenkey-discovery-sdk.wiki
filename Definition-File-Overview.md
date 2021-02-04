@@ -10,39 +10,6 @@ This volume is how you will provide Discovery with your own custom intents and e
 
 The first thing you will need in this folder is a definition file called `definitions.yaml`.
 This file is expected to be valid YAML.
-
-## Creating a `definitions.yaml` File To Classify Intents
-
-Let's take a look at an example definition file that identifies speakers talking about hotdogs.
-
-`definitions.yaml`
-```yaml
-intents:
-  hot_dog:
-    examples:
-      - "i would like to order a hot dog"
-      - "how many hot dogs can ten dollars buy"
-      - "later today I am going to grill and eat some hotdogs"
-  not_hot_dog:
-    examples:
-      - "this salad sure is delicious"
-      - "there is a snow leopard in the tundra"
-      - "I have low cholesterol"
-```
-
-The above definition file contains a single key, `intents`, which contains intent definitions.
-
-The `intents` property is made of two intent definitions: `hot_dog` and `not_hot_dog`.
-Each intent definition then has a series of examples.
-
-Discovery will use these examples to learn what instances of `hot_dog` and `not_hot_dog` look like.
-
-If we start up Discovery with the above definition, we can then use Discovery to classify intents.
-We can send Discovery a transcript `"i ate three hot dogs for lunch today"`, and it will successfully identify the "intent" of the transcript as `hotdog`.
-
-The above definition file only has three example sentences per intent.
-In practice, you will want many more examples to improve accuracy in your definition file.
-
 For a more detailed explanation of the available options for creating custom intent definitions, see the [Intent Definitions Documentation](Intent-Definitions).
 
 ## Adding Entities to the `definitions.yaml`
