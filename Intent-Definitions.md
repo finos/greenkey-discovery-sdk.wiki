@@ -61,11 +61,7 @@ For more information on how to use regex with Discovery definitions, click [here
 
 ### `entities`
 
-You may decide that you do not need Discovery to classify your intents for you.
-In this case, you can skip the training of intent classification that happens on the container startup.
-
-To do this, simply omit the `examples` property.
-Instead, provide an `entities` property that contains a list of the entities that you would like Discovery to detect in a particular intent.
+Provide an `entities` property that contains a list of the entities that you would like Discovery to detect in a particular intent.
 
 Example intent with `entities` property defined instead of `examples`
 ```yaml
