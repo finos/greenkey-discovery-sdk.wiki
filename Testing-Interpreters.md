@@ -60,7 +60,7 @@ You can include the extension when specifying your test file if you wish, or use
 
 For the `digit` example, you can run the tests as follows:
 
-`python test_nlp.py --interpreter-directory examples/digit/custom --tests examples/digit/tests`
+`python test_nlp.py --interpreter-directory examples --tests examples/digit_tests`
 
 And get this output:
 ```
@@ -82,7 +82,7 @@ You can also launch Discovery separately from testing:
 
 ```bash
 # NOTE the path here 
-$ python3 launch.py discovery --interpreter-directory examples/digit/custom
+$ python3 launch.py discovery --interpreter-directory examples
 ``` 
 
 ## Testing with Real Audio

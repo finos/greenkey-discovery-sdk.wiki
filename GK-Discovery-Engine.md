@@ -54,13 +54,13 @@ A typical workflow may include the following:
 #### Using the cli_sdk to interactively test your interpreter
 ```python
 >>> import cli_sdk
->>> cli_sdk.start("examples/digit/custom")
+>>> cli_sdk.start("examples")
 [VERBOSE_LOGGING]
 >>> cli_sdk.get_response("digit","please dial eight", raw_data=True)
 {'transcript': 'please dial eight',
  'intents': [{'label': 'digit',
    'probability': 1.0,
-   'entities': [{'label': 'room_number',
+   'entities': [{'label': 'digits',
      'matches': [{'value': '8',
        'probability': 1.0,
        'lattice_path': [[2, 0, None]],
@@ -78,12 +78,12 @@ A typical workflow may include the following:
 
 #### Running tests (automatically starts and stops discovery)
 ```bash
-python3 test_nlp.py --durations=5 --interpreter-directory examples/digit/custom --tests examples/digit/tests.txt
+python3 test_nlp.py --durations=5 --interpreter-directory examples --tests examples/digit_tests.txt
 ```
 
 #### Launching discovery to test with an HTTP client like cURL
 ```bash
-python3 launch.py discovery --interpreter-directory examples/digit
+python3 launch.py discovery --interpreter-directory examples/
 ```
 
 #### Shutdown discovery

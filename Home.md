@@ -18,7 +18,6 @@ Here you will find detailed documentation on how to customize Discovery.
   * [CLI SDK](Discovery-CLI-SDK)
 * [Building and Testing a Financial Product Interpreter](Building-and-Testing-a-Financial-Product-Interpreter)
 * [Best Practices for Developing Interpreters](Best-Practices-for-Developing-Interpreters)
-* [Deploying intent classifier models in production](Productionizing-Intent-Models)
 
 To see where the project is headed, checkout our [Roadmap](Roadmap).
 

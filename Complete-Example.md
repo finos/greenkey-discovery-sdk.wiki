@@ -8,7 +8,7 @@ For this example, we will create an interpreter that can create directions for a
 ## Step 1: Create a "custom" directory
 
 We will need to create a directory to hold our custom "intents" and "entities" definition file.
-You can name this directory anything you like, but the convention is to name this directory `custom`.
+You can name this directory anything you like, but this needs to be mounted to the `custom` inside the Discovery container.
 
 You will also need a file called `definitions.yaml` to store your intents definitions.
 

@@ -88,11 +88,7 @@ You can set `[custom-tag]` to any tag you would like.
 
 1. Test your new interpreter
 
-Set your custom tag as an environment variable, then follow the [interactive SDK] instructions to launch and test your interpreter:
-
-```
-export TAG=[custom-tag]
-```
+Set your target Discovery tag within client.env, then follow the [interactive SDK] instructions to launch and test your interpreter:
 
 Once you launch the SDK, set the schema key on the side bar to `interpreted_quote`.
 
