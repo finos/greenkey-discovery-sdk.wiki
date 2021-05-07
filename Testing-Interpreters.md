@@ -52,7 +52,7 @@ In the above example, setting `intent_whitelist: digit` forces discovery to only
 
 ## Executing Test Cases
 
-1) Edit your `discovery_config.py` to specify your `LICENSE_KEY`, or add it to your environment (`export LICENSE_KEY=XYZ`)
+1) Edit your `client.env` to specify your `LICENSE_KEY` or add it to your environment (`export LICENSE_KEY=XYZ`)
 
 2) Execute `python test_nlp.py --interpreter-directory path_to_your_interpreter --tests path_to_your_test_file` to test your interpreter. `test_nlp.py` launches a Discovery Docker container and performs testing on `your_test_file.txt`, where tests pass if they have defined entities present in the most likely found intent. 
 
