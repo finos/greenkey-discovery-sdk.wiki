@@ -126,7 +126,7 @@ Send the following request from the command line.
 ```bash
 curl -X POST http://localhost:8000/process \
      -H "Content-type: application/json" \
-     -d '{"intents":["directions"], "transcript": "I need directions to get to the bank by car"}'
+     -d '{"middlewareConfig": {"DISCOVERY": {"models": ["directions"], "enabled": true}}, "transcript": "I need directions to get to the bank by car"}'
 ```
 
 You should get this response back from Discovery:
@@ -294,7 +294,7 @@ After the container boots up, send the following request from the command line.
 ```bash
 curl -X POST http://localhost:8000/process \
      -H "Content-type: application/json" \
-     -d '{"intents":["directions"], "transcript": "I need directions to fifty five um west monroe by bus"}'
+     -d '{"middlewareConfig": {"DISCOVERY": {"models": ["directions"], "enabled": true}}, "transcript": "I need directions to fifty five um west monroe by bus"}'
 ```
 
 You should get this response back from Discovery:
@@ -485,7 +485,7 @@ After the container boots up, resend the following request from the command line
 ```bash
 curl -X POST http://localhost:8000/process \
      -H "Content-type: application/json" \
-     -d '{"intents":["directions"], "transcript": "I need directions to fifty five um west monroe by bus"}'
+     -d '{"middlewareConfig": {"DISCOVERY": {"models": ["directions"], "enabled": true}}, "transcript": "I need directions to fifty five um west monroe by bus"}'
 ```
 
 Your return json should look like the following:
