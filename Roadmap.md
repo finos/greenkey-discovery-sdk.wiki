@@ -7,10 +7,10 @@
 - ✅ Add tools for easier extension of financial interpreters
 
 ### Q2
-- 🔲 Support transformer models for classification
+- ✅ Support transformer models for classification
 
 ### Q3
-- 🔲 Support entity models that leverage labeled data
+- ✅ Support entity models that leverage labeled data
 
 ### Q4
 - 🔲 FDC3 output format
