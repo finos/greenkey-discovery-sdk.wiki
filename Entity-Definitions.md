@@ -1,5 +1,3 @@
-<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="200" />
-
 # Creating Valid Entity Definitions
 
 There is more than one way to create an entity definition.
