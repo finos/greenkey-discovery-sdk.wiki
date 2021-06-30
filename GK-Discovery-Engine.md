@@ -1,5 +1,3 @@
-<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="200" />
-
 An overview and best practices for using GreenKey natural language processing (NLP) services to find and interpret patterns in human conversations.
 
 These NLP services can be useful for a variety of applications such as:
