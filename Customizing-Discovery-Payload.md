@@ -145,6 +145,31 @@ entities:
     - pasta 
 ```
 
+If you define an entity in terms of other entities, you can access those with repeated periods. For example, this is how you might reference components of components.
+
+```
+intents:
+  food_order:
+    entities:
+      - order
+    schema:
+      return_json:
+        food: "@order.food_item.type"
+        size: "@order.food_item.size"
+entities:
+  order:
+    - "@food_item"
+  food_item:
+    - "@size @type"
+  size:
+    - small
+    - large
+  type:
+    - salad
+    - pasta 
+```
+
+
 #### Interpreted Transcript
 
 Entities also come with an 'interpreted_transcript' property, that can be used to see un-formatted utterances. These are accessed with the same "dot notation".
@@ -166,3 +191,10 @@ intents:
   "spoken_utterance": "three bananas"
 }
 ```
+
+## Using Discovery in production
+
+Please note that there are restrictions around using schema populatino in production with the rest of the GreenKey stack.
+
+1. Only certain key:value pairs under the `interpreted_quote` field are allowed. The allowed keys under `interpreted_quote` are `imString`, `product_class`, the `product`, `price`, `direction`, `quantity`, `tickers`, and `product_details`.
+1. Arbitrary JSON can only be stored under the `interpreted_fields` key for each segment. No other arbitrary keys are persisted by the GK data model.
