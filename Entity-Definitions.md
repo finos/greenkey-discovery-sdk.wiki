@@ -198,7 +198,7 @@ If you would like to replace any found entities with some formatted representati
 In the above example, the user can say "apple", but the payload from Discovery will contain "AAPL".
 
 
-## Case sensitivity
+## case_sensitive
 
 
 ```yaml
@@ -207,13 +207,13 @@ In the above example, the user can say "apple", but the payload from Discovery w
       - apple
       - pear
       - banana
-      - case_sensitive: False
+      - case_sensitive: false
 ```
 
-By default, discovery will assume all tokens are input as lower cased text unless a regex pattern is used.
-If you'd like to avoid using regex and still manually specify a list of tokens to match in a case-insensitive manner, you can specify `case-sensitive: false` for the entity.
+By default, discovery will lowercase input tokens and only match lowercased input text. For instance, '"apple"' would be matched by default (`case_sensitive: true`) but `"Apple"` would not.
+It's possible to specify explicit strings via regex, but if you'd like to avoid using regex and still manually specify a list of tokens to match in a case-insensitive manner, you can specify `case-sensitive: false` for the entity.
 
-In the above example, text input containing `"apple","pear", "BANANA"` would all be matched by the `fruit` entity.
+In the above example, text input containing `"apple","pear", "BANANA"` would all be matched by the `fruit` entity thanks to the `case_sensitive: false` option for that entity. 
 
 ## Exposing entity components in returned JSON
 
