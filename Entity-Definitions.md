@@ -197,6 +197,24 @@ If you would like to replace any found entities with some formatted representati
 
 In the above example, the user can say "apple", but the payload from Discovery will contain "AAPL".
 
+
+## Case sensitivity
+
+
+```yaml
+  entities:
+    fruit:
+      - apple
+      - pear
+      - banana
+      - case_sensitive: False
+```
+
+By default, discovery will assume all tokens are input as lower cased text unless a regex pattern is used.
+If you'd like to avoid using regex and still manually specify a list of tokens to match in a case-insensitive manner, you can specify `case-sensitive: false` for the entity.
+
+In the above example, text input containing `"apple","pear", "BANANA"` would all be matched by the `fruit` entity.
+
 ## Exposing entity components in returned JSON
 
 The returned json from discovery can be customized through defining the schema to be output. Our [example](https://github.com/finos-voice/greenkey-discovery-sdk/wiki/Complete-Example#step-9-customizing-your-return-json-from-discovery) demonstrates how to add custom json output using a schema.
