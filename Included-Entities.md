@@ -7,7 +7,7 @@ Discovery comes with the following entity definitions included:
 |`@num`| Numbers | "one", "thousand", "million" |`text2int`|
 |`@letter`| Individual letters | "a", "b", "alpha", "bravo"|`alphaToA`|
 |`@num_ord`| Ordinal numbers | "first", "second"|`text2int`|
-|`@num_plural"`| Plural numbers | "ones", "thousands"|`text2int`|
+|`@num_plural`| Plural numbers | "ones", "thousands"|`text2int`|
 |`@time_month`| Calendar months | "January", "February"|none|
 |`@time_day`| Days of the week |"Monday", "Tuesday"|none|
 |`@time_week`| Week words |"week", "weeks"|none|
