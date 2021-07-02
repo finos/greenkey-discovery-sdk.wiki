@@ -194,7 +194,7 @@ intents:
 
 ## Using Discovery in production
 
-Please note that there are restrictions around using schema populatino in production with the rest of the GreenKey stack.
+Please note that there are restrictions around using schema population in production with the rest of the GreenKey stack.
 
 1. Only certain key:value pairs under the `interpreted_quote` field are allowed. The allowed keys under `interpreted_quote` are `imString`, `product_class`, the `product`, `price`, `direction`, `quantity`, `tickers`, and `product_details`.
 1. Arbitrary JSON can only be stored under the `interpreted_fields` key for each segment. No other arbitrary keys are persisted by the GK data model.
