@@ -1,5 +1,3 @@
-<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="200" />
-
 # Using Regex With Entity Patterns
 
 Discovery definitions allow you to use regex on entities.
