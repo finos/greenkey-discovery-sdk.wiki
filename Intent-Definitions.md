@@ -139,7 +139,7 @@ intents:
         entity_A: "@entity_A"
         entity_B: "@entity_B"
     required_entities: "@entity_A"
-    discovered_entities_validation: "my_intent_validation.py"
+    intent_validation: "my_intent_validation.py"
     hyperparameters:
       - prefer_fewer_gaps: 6.0
       - prefer_longer_lattices: 1.0
