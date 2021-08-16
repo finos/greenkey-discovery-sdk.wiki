@@ -1,5 +1,3 @@
-<img src="https://greenkeytech.com/wp-content/uploads/2019/02/gk_logo_colorlight.png" width="200" />
-
 # Dealing with Capitalization
 
 When adding words to an entity definition, words should be lower-cased. 
